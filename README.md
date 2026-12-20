@@ -1,8 +1,8 @@
 # 2027 运维技术支持校招岗位清单（每日更新）
 
-最近 30 天企业官网新发布的运维技术支持方向的校招岗位，共 112 个，每天自动更新。
+最近 30 天企业官网新发布的运维技术支持方向的校招岗位，共 102 个，每天自动更新。
 
-最近更新：2026-12-19（北京时间）
+最近更新：2026-12-20（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_devops_campus)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -50,12 +50,12 @@
 
 ## 目录
 
-- [运维工程师](#运维工程师)（44）
-- [IT技术支持](#it技术支持)（19）
+- [运维工程师](#运维工程师)（36）
+- [IT技术支持](#it技术支持)（18）
 - [网络安全](#网络安全)（16）
 - [运维开发工程师](#运维开发工程师)（5）
 - [网络工程师](#网络工程师)（5）
-- [系统安全](#系统安全)（3）
+- [系统安全](#系统安全)（2）
 - [技术文档工程师](#技术文档工程师)（2）
 - [系统管理员](#系统管理员)（1）
 - [其他](#其他)（17）
@@ -91,7 +91,6 @@
 | 绿源集团控股 | 运维工程师(J11417) | 金华 | 2026-11-28 | — | [投递](https://jinliqiuzhi.com/jobs/1179259.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 中国东方电气集团 | 风电叶片技术（复合材料方向） | 成都 | 2026-11-26 | — | [投递](https://jinliqiuzhi.com/jobs/1175556.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 北京航天神舟实创科技 | 平台运维与数据应用 | 北京 | 2026-11-26 | — | [投递](https://jinliqiuzhi.com/jobs/1175169.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| 吉利汽车集团 | 远程诊断岗 | 杭州 | 2026-11-26 | — | [投递](https://jinliqiuzhi.com/jobs/1172117.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 中国金融信息中心 | 数字技术 | 上海 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1171737.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 中国平安 | 主机运维工程师 | 深圳 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1167474.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 中国平安 | 应用运维工程师 | 深圳 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1167475.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88) |
@@ -101,13 +100,6 @@
 | 新华社 | 技术人员 | — | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1168193.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 江药集团 | 系统运维工程师 | 南昌 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1162706.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 江西省政大检测 | 信息部人员 | 南昌 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1162640.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| 中国电气装备集团 | 产品设计（博士） | 许昌 | 2026-11-21 | — | [投递](https://jinliqiuzhi.com/jobs/1160455.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| 中国电气装备集团 | 产品设计（博士） | 许昌 | 2026-11-21 | — | [投递](https://jinliqiuzhi.com/jobs/1160162.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| 中国电气装备集团 | 产品设计（博士） | 成都 | 2026-11-21 | — | [投递](https://jinliqiuzhi.com/jobs/1160411.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| 康龙化成科技发展 | 2027-本科-IDT运维工程师-西安 | 西安 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160807.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| 中冶建筑研究总院 | 运维工程师-2027校招 | 天津 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1161047.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| 中冶建筑研究总院 | 运维工程师-2027校招 | 天津 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160297.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| 量旋科技 | 基础设施部署与运维工程师 | 深圳 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1161728.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 
 ## IT技术支持
 
@@ -131,7 +123,6 @@
 | 超聚变 | IT技术工程师(浙江） | — | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1167575.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=IT%E6%8A%80%E6%9C%AF%E6%94%AF%E6%8C%81) |
 | 超聚变 | IT技术工程师(广州） | 广州 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1167574.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=IT%E6%8A%80%E6%9C%AF%E6%94%AF%E6%8C%81) |
 | 江西省政大检测 | 信息员 | 南昌 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1162641.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=IT%E6%8A%80%E6%9C%AF%E6%94%AF%E6%8C%81) |
-| 中汇人寿保险股份有限公司上海分公司 | 运营管理类 | 上海 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160997.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=IT%E6%8A%80%E6%9C%AF%E6%94%AF%E6%8C%81) |
 
 ## 网络安全
 
@@ -180,7 +171,6 @@
 |---|---|---|---|---|---|
 | 大华 | 【研发中心】2027届网络安全工程师（产品安全方向）(J24838) | 杭州 | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1200583.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E7%B3%BB%E7%BB%9F%E5%AE%89%E5%85%A8) |
 | 博世 | JMP-AI Security Engineer（XC） | 苏州、上海 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1198805.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E7%B3%BB%E7%BB%9F%E5%AE%89%E5%85%A8) |
-| 卡斯柯信号 | 12.软件安全工程师 | 上海 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1158826.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E7%B3%BB%E7%BB%9F%E5%AE%89%E5%85%A8) |
 
 ## 技术文档工程师
 
