@@ -1,8 +1,8 @@
 # 2027 运维技术支持校招岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的运维技术支持方向的校招岗位，兼顾 2026 届春招补录与 2027 届校招，共 **101** 个，每天自动更新。
+最近 30 天企业官网新发布的运维技术支持方向的校招岗位，兼顾 2026 届春招补录与 2027 届校招，共 **109** 个，每天自动更新。
 
-最近更新：**2026-12-21**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-22**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>101</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/campus/devops.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_devops_campus">锦鲤求职 · 运维技术支持校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>109</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/campus/devops.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_devops_campus">锦鲤求职 · 运维技术支持校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/directions/campus/devops.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_devops_campus">
@@ -31,14 +31,14 @@
 ## 目录
 
 - [运维工程师](#运维工程师)（36）
-- [IT技术支持](#it技术支持)（17）
+- [IT技术支持](#it技术支持)（18）
 - [网络安全](#网络安全)（16）
-- [运维开发工程师](#运维开发工程师)（5）
-- [网络工程师](#网络工程师)（5）
+- [运维开发工程师](#运维开发工程师)（8）
+- [网络工程师](#网络工程师)（7）
+- [系统管理员](#系统管理员)（2）
 - [系统安全](#系统安全)（2）
 - [技术文档工程师](#技术文档工程师)（2）
-- [系统管理员](#系统管理员)（1）
-- [其他](#其他)（17）
+- [其他](#其他)（18）
 
 ## 运维工程师
 
@@ -86,6 +86,7 @@
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
 | **零跑科技** | **[IT财务产品运营(J18629)](https://jinliqiuzhi.com/jobs/1216603.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=IT%E6%8A%80%E6%9C%AF%E6%94%AF%E6%8C%81)** | 杭州 | 2026-12-18 | — |
+| **宜宾人才发展集团** | **[校招-宜宾普什联动科技有限公司-信息化技术A000I8](https://jinliqiuzhi.com/jobs/1209267.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=IT%E6%8A%80%E6%9C%AF%E6%94%AF%E6%8C%81)** | 宜宾 | 2026-12-15 | — |
 | **智元机器人** | **[【共创】市场运营专员](https://jinliqiuzhi.com/jobs/1206866.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=IT%E6%8A%80%E6%9C%AF%E6%94%AF%E6%8C%81)** | 上海 | 2026-12-14 | — |
 | **国药控股苏州市医疗器械** | **[信息专员](https://jinliqiuzhi.com/jobs/1207929.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=IT%E6%8A%80%E6%9C%AF%E6%94%AF%E6%8C%81)** | 苏州 | 2026-12-14 | — |
 | **上海中远海运资讯科技** | **[系统运维操作岗](https://jinliqiuzhi.com/jobs/1203927.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=IT%E6%8A%80%E6%9C%AF%E6%94%AF%E6%8C%81)** | 上海 | 2026-12-11 | — |
@@ -128,6 +129,9 @@
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **中国电建** | **[SRE运维工程师(J10637)](https://jinliqiuzhi.com/jobs/1218250.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%BC%80%E5%8F%91%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-12-21 | — |
+| ↳ | **[SRE运维工程师(J10637)](https://jinliqiuzhi.com/jobs/1217724.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%BC%80%E5%8F%91%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-12-21 | — |
+| ↳ | **[SRE运维工程师(J10637)](https://jinliqiuzhi.com/jobs/1217666.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%BC%80%E5%8F%91%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-12-21 | — |
 | **软通动力** | **[【27届】AI Infra调度与稳定性工程师](https://jinliqiuzhi.com/jobs/1216300.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%BC%80%E5%8F%91%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-12-18 | — |
 | **北京神舟航天软件技术** | **[智能运维工程师-2027校园招聘(J10266)](https://jinliqiuzhi.com/jobs/1199293.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%BC%80%E5%8F%91%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-12-09 | — |
 | **上海电力** | **[上电投资-数智化工程师](https://jinliqiuzhi.com/jobs/1197039.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%BC%80%E5%8F%91%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 上海 | 2026-12-08 | — |
@@ -138,11 +142,20 @@
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **飞速创新** | **[解决方案部TE工程师（上海）(J12214)](https://jinliqiuzhi.com/jobs/1219067.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E7%BD%91%E7%BB%9C%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 上海 | 2026-12-21 | — |
+| ↳ | **[解决方案部TE工程师（石家庄）(J12222)](https://jinliqiuzhi.com/jobs/1219068.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E7%BD%91%E7%BB%9C%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 石家庄 | 2026-12-21 | — |
 | **金山云** | **[27届校招-系统运维工程师(J19353)](https://jinliqiuzhi.com/jobs/1205705.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E7%BD%91%E7%BB%9C%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-12-10 | — |
 | **北京神舟航天软件技术** | **[云平台网络运维工程师-2027校园招聘(J10267)](https://jinliqiuzhi.com/jobs/1199294.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E7%BD%91%E7%BB%9C%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-12-09 | — |
 | **南凌科技** | **[初级技术工程师（2027届校招）](https://jinliqiuzhi.com/jobs/1194859.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E7%BD%91%E7%BB%9C%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 深圳 | 2026-12-07 | — |
 | **中邮建技术** | **[智算工程师](https://jinliqiuzhi.com/jobs/1182315.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E7%BD%91%E7%BB%9C%E5%B7%A5%E7%A8%8B%E5%B8%88)** | — | 2026-12-01 | — |
 | **中国平安** | **[网络运维工程师](https://jinliqiuzhi.com/jobs/1167473.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E7%BD%91%E7%BB%9C%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 深圳 | 2026-11-25 | — |
+
+## 系统管理员
+
+| 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
+|---|---|---|---|---|
+| **云南锡业新材料** | **[信息化系统管理员](https://jinliqiuzhi.com/jobs/1217745.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E7%B3%BB%E7%BB%9F%E7%AE%A1%E7%90%86%E5%91%98)** | 郴州 | 2026-12-21 | — |
+| **中外运集装箱运输** | **[系统管理(J10268)](https://jinliqiuzhi.com/jobs/1195841.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E7%B3%BB%E7%BB%9F%E7%AE%A1%E7%90%86%E5%91%98)** | 上海 | 2026-12-07 | — |
 
 ## 系统安全
 
@@ -157,12 +170,6 @@
 |---|---|---|---|---|
 | **徐工** | **[技术文档开发助理工程师](https://jinliqiuzhi.com/jobs/1194910.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E6%8A%80%E6%9C%AF%E6%96%87%E6%A1%A3%E5%B7%A5%E7%A8%8B%E5%B8%88)** | — | 2026-12-07 | — |
 | **飞速创新** | **[技术文档助理工程师(J12226)](https://jinliqiuzhi.com/jobs/1196939.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E6%8A%80%E6%9C%AF%E6%96%87%E6%A1%A3%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 上海 | 2026-12-07 | — |
-
-## 系统管理员
-
-| 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
-|---|---|---|---|---|
-| **中外运集装箱运输** | **[系统管理(J10268)](https://jinliqiuzhi.com/jobs/1195841.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E7%B3%BB%E7%BB%9F%E7%AE%A1%E7%90%86%E5%91%98)** | 上海 | 2026-12-07 | — |
 
 ## 其他
 
@@ -184,6 +191,7 @@
 | ↳ | **[技术人员](https://jinliqiuzhi.com/jobs/1168198.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=other)** | — | 2026-11-24 | — |
 | **深圳市科皓信息技术** | **[技术支持工程师](https://jinliqiuzhi.com/jobs/1163490.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=other)** | 南昌 | 2026-11-23 | — |
 | **江西佳时特数控** | **[信息化管培生](https://jinliqiuzhi.com/jobs/1162687.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=other)** | 南昌 | 2026-11-23 | — |
+| **中亦科技** | **[数据库/系统初工培养(J12219)](https://jinliqiuzhi.com/jobs/1218364.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=DBA)** | 深圳 | 2026-12-21 | — |
 | **航天新长征大道科技** | **[系统集成工程师](https://jinliqiuzhi.com/jobs/1173560.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E7%B3%BB%E7%BB%9F%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-11-26 | — |
 
 ## 按方向看（锦鲤求职全职类岗位矩阵）
