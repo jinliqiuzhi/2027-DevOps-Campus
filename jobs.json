@@ -1,7 +1,248 @@
 {
-  "updated": "2026-12-22",
-  "from": "2026-11-23",
+  "updated": "2026-12-23",
+  "from": "2026-11-24",
   "jobs": [
+    {
+      "id": 1221231,
+      "title": "IT桌面运维（2027年应届生）",
+      "company": "安擎",
+      "brand": "安擎",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/SBqvV2ucumW3JYnCh4ECb2Y.png",
+      "company_tags": [],
+      "url": "https://enginetech.zhiye.com/social/detail?jobAdId=fbb8ede5-ef91-47d5-aba2-78459b34d8b0",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "运维/技术支持",
+      "category_l3": "IT技术支持",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "计算机科学与技术",
+        "软件工程",
+        "网络工程"
+      ],
+      "graduation_requirement": "IT桌面运维（2027年应届生）\n本科及以上学历，计算机科学与技术、网络工程、软件工程等相关专业，应届毕业生。",
+      "major_requirement": "本科及以上学历，计算机科学与技术、网络工程、软件工程等相关专业，应届毕业生。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 6000,
+      "salary_max": 8000,
+      "skills": [
+        "Windows 操作系统安装、配置及常见故障排查",
+        "TCP/IP、DNS 等网络基础知识"
+      ],
+      "posted_at": "2026-12-22T05:21:14",
+      "first_seen_at": "2026-12-22T21:15:21.708630",
+      "last_seen_at": "2026-12-22T21:16:08.115465"
+    },
+    {
+      "id": 1221484,
+      "title": "运维工程师(J12373)",
+      "company": "星纵数字",
+      "brand": "星纵数字",
+      "company_logo_url": null,
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://yeastar.zhiye.com/campus/detail?jobAdId=4ed9dce3-ded5-4ace-b2d1-fa344ac8ca3d",
+      "status": "open",
+      "cities": [
+        "厦门"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "福建",
+          "city": "厦门"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "运维/技术支持",
+      "category_l3": "运维工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "电子信息类",
+        "通信工程",
+        "计算机类",
+        "计算机科学与技术",
+        "软件工程",
+        "网络空间安全"
+      ],
+      "graduation_requirement": "2027 届本科及以上学历，计算机、网络空间安全、通信、电子信息、软件工程等相关专业。",
+      "major_requirement": "2027 届本科及以上学历，计算机、网络空间安全、通信、电子信息、软件工程等相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Linux 常用命令、服务管理、日志排查、权限与防火墙配置",
+        "TCP／IP、DNS、HTTP／HTTPS、负载均衡、NAT 等基础原理",
+        "Docker、Kubernetes 基本概念",
+        "公有云（AWS／阿里云等）",
+        "Shell 或 Python 自动化脚本",
+        "常见 Web 与系统漏洞原理（如 SQL 注入、越权、命令执行）",
+        "CVE 漏洞的处置流程",
+        "英文技术文档阅读",
+        "海外客户书面沟通"
+      ],
+      "posted_at": "2026-12-22T02:47:38",
+      "first_seen_at": "2026-12-22T22:34:45.541634",
+      "last_seen_at": "2026-12-22T22:35:26.372261"
+    },
+    {
+      "id": 1219672,
+      "title": "信息发展部信息化运维岗",
+      "company": "连云港新东方国际货柜码头有限公司",
+      "brand": "连云港新东方国际货柜码头",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1SkdGYqdU9h2oQdNE3irANx.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232558526122166414",
+      "status": "open",
+      "cities": [
+        "连云港"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "连云港"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "运维/技术支持",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 5000,
+      "salary_max": 10000,
+      "skills": [
+        "英语水平良好",
+        "CET-4以上证书",
+        "主流的开发语言，如Java、C+、Python等",
+        "数据库操作，包括SQL语言以及常用的数据库管理系统",
+        "编程习惯和代码规范",
+        "软件开发流程，包括需求分析、设计、编码、测试等各个环节"
+      ],
+      "posted_at": "2026-12-21T16:00:00",
+      "first_seen_at": "2026-12-22T19:06:48.871189",
+      "last_seen_at": "2026-12-22T20:05:33.046740"
+    },
+    {
+      "id": 1219643,
+      "title": "信息发展部信息化运维岗",
+      "company": "连云港新东方国际货柜码头有限公司",
+      "brand": "连云港新东方国际货柜码头",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1SkdGYqdU9h2oQdNE3irANx.ico",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232558526122166414",
+      "status": "open",
+      "cities": [
+        "连云港"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "连云港"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "运维/技术支持",
+      "category_l3": "运维工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 5000,
+      "salary_max": 10000,
+      "skills": [
+        "英语水平良好",
+        "CET-4以上证书",
+        "Java",
+        "C+",
+        "Python",
+        "数据库操作，包括SQL语言以及常用的数据库管理系统",
+        "编程习惯和代码规范",
+        "编写高质量、可维护的代码",
+        "软件开发流程，包括需求分析、设计、编码、测试等各个环节"
+      ],
+      "posted_at": "2026-12-21T16:00:00",
+      "first_seen_at": "2026-12-22T19:05:27.716726",
+      "last_seen_at": "2026-12-22T19:06:18.397142"
+    },
     {
       "id": 1218364,
       "title": "数据库/系统初工培养(J12219)",
@@ -55,14 +296,14 @@
       ],
       "posted_at": "2026-12-21T08:35:04",
       "first_seen_at": "2026-12-21T20:13:13.596662",
-      "last_seen_at": "2026-12-21T20:14:44.135339"
+      "last_seen_at": "2026-12-22T20:28:34.211663"
     },
     {
       "id": 1219067,
       "title": "解决方案部TE工程师（上海）(J12214)",
       "company": "飞速创新",
       "brand": "飞速创新",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/44eZQY477CeO40onlZ2P6o2c.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/wEtTw27wUA92Cvvtl39QQ04.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -112,14 +353,14 @@
       ],
       "posted_at": "2026-12-21T08:15:45",
       "first_seen_at": "2026-12-21T21:06:52.159702",
-      "last_seen_at": "2026-12-21T21:11:22.024009"
+      "last_seen_at": "2026-12-22T21:16:52.792659"
     },
     {
       "id": 1219068,
       "title": "解决方案部TE工程师（石家庄）(J12222)",
       "company": "飞速创新",
       "brand": "飞速创新",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/44eZQY477CeO40onlZ2P6o2c.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/wEtTw27wUA92Cvvtl39QQ04.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -169,7 +410,7 @@
       ],
       "posted_at": "2026-12-21T08:14:38",
       "first_seen_at": "2026-12-21T21:06:52.159702",
-      "last_seen_at": "2026-12-21T21:11:26.911690"
+      "last_seen_at": "2026-12-22T21:16:52.792659"
     },
     {
       "id": 1217745,
@@ -226,7 +467,7 @@
       ],
       "posted_at": "2026-12-21T07:32:20",
       "first_seen_at": "2026-12-21T19:23:23.558929",
-      "last_seen_at": "2026-12-21T19:24:14.769210"
+      "last_seen_at": "2026-12-22T19:23:23.316408"
     },
     {
       "id": 1218250,
@@ -288,7 +529,7 @@
       ],
       "posted_at": "2026-12-21T07:16:07",
       "first_seen_at": "2026-12-21T20:01:43.352377",
-      "last_seen_at": "2026-12-21T20:02:34.191855"
+      "last_seen_at": "2026-12-22T20:17:37.587907"
     },
     {
       "id": 1217724,
@@ -351,7 +592,7 @@
       ],
       "posted_at": "2026-12-21T07:15:16",
       "first_seen_at": "2026-12-21T19:23:03.512154",
-      "last_seen_at": "2026-12-21T19:42:16.097461"
+      "last_seen_at": "2026-12-22T19:23:05.554832"
     },
     {
       "id": 1217666,
@@ -422,7 +663,7 @@
       ],
       "posted_at": "2026-12-21T07:15:16",
       "first_seen_at": "2026-12-21T19:20:28.424455",
-      "last_seen_at": "2026-12-21T19:21:25.116632"
+      "last_seen_at": "2026-12-22T19:20:44.781968"
     },
     {
       "id": 1215941,
@@ -475,7 +716,7 @@
       "skills": [],
       "posted_at": "2026-12-18T08:30:41",
       "first_seen_at": "2026-12-18T20:15:31.559681",
-      "last_seen_at": "2026-12-21T20:15:30.838269"
+      "last_seen_at": "2026-12-22T20:30:50.834148"
     },
     {
       "id": 1216301,
@@ -536,7 +777,7 @@
       ],
       "posted_at": "2026-12-18T03:25:58",
       "first_seen_at": "2026-12-18T20:56:22.032278",
-      "last_seen_at": "2026-12-21T20:50:43.643004"
+      "last_seen_at": "2026-12-22T20:58:23.501003"
     },
     {
       "id": 1216300,
@@ -601,7 +842,7 @@
       ],
       "posted_at": "2026-12-18T03:25:47",
       "first_seen_at": "2026-12-18T20:56:22.032278",
-      "last_seen_at": "2026-12-21T20:50:43.643004"
+      "last_seen_at": "2026-12-22T20:58:23.501003"
     },
     {
       "id": 1216603,
@@ -659,56 +900,7 @@
       ],
       "posted_at": "2026-12-18T01:25:31",
       "first_seen_at": "2026-12-18T21:36:20.217458",
-      "last_seen_at": "2026-12-21T21:44:23.193111"
-    },
-    {
-      "id": 1213662,
-      "title": "生产运行-信息技术类",
-      "company": "国能浚县生物发电有限公司",
-      "brand": "国能浚县生物发电",
-      "company_logo_url": null,
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=231801064985200636",
-      "status": "open",
-      "cities": [
-        "鹤壁"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "河南",
-          "city": "鹤壁"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "运维/技术支持",
-      "category_l3": "运维工程师",
-      "education_min": "college",
-      "years_min": null,
-      "years_max": null,
-      "industries": [],
-      "majors": [],
-      "graduation_requirement": "工作年限=应届生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "生产信息系统维护"
-      ],
-      "posted_at": "2026-12-16T16:00:00",
-      "first_seen_at": "2026-12-17T19:23:05.622562",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
+      "last_seen_at": "2026-12-22T21:36:23.388913"
     },
     {
       "id": 1213659,
@@ -768,54 +960,7 @@
       "skills": [],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T19:23:05.622562",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
-    },
-    {
-      "id": 1213617,
-      "title": "生产运行-信息技术类",
-      "company": "国能浚县生物发电有限公司",
-      "brand": "国能浚县生物发电",
-      "company_logo_url": null,
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=231801064985200636",
-      "status": "open",
-      "cities": [
-        "鹤壁"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "河南",
-          "city": "鹤壁"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "运维/技术支持",
-      "category_l3": "运维工程师",
-      "education_min": "college",
-      "years_min": null,
-      "years_max": null,
-      "industries": [],
-      "majors": [],
-      "graduation_requirement": "应届生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-16T16:00:00",
-      "first_seen_at": "2026-12-17T19:20:44.698512",
-      "last_seen_at": "2026-12-21T19:21:42.334429"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1213615,
@@ -875,14 +1020,14 @@
       "skills": [],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T19:20:44.698512",
-      "last_seen_at": "2026-12-21T19:21:42.334429"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1211473,
       "title": "运营管理岗",
       "company": "国电投（苏州）共享服务有限公司",
       "brand": "国电投共享服务",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/49ZXub4iReuO3GjFNu1zeRxz.png",
       "company_tags": [
         "soe"
       ],
@@ -939,14 +1084,14 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-16T19:23:46.605437",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1211430,
       "title": "运营管理岗",
       "company": "国电投（苏州）共享服务有限公司",
       "brand": "国电投共享服务",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/49ZXub4iReuO3GjFNu1zeRxz.png",
       "company_tags": [
         "soe"
       ],
@@ -996,7 +1141,7 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-16T19:21:29.408607",
-      "last_seen_at": "2026-12-21T19:21:42.334429"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1209267,
@@ -1049,14 +1194,14 @@
       ],
       "posted_at": "2026-12-15T10:00:00",
       "first_seen_at": "2026-12-15T19:24:46.141030",
-      "last_seen_at": "2026-12-21T19:23:11.992759"
+      "last_seen_at": "2026-12-22T19:23:14.021434"
     },
     {
       "id": 1206866,
       "title": "【共创】市场运营专员",
       "company": "智元机器人",
       "brand": "智元机器人",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/17C8253lTXHy25WqzNu2qOs.png",
       "company_tags": [
         "unicorn",
         "ai_startup"
@@ -1115,7 +1260,7 @@
       ],
       "posted_at": "2026-12-14T00:32:20.081000",
       "first_seen_at": "2026-12-14T19:25:21.809768",
-      "last_seen_at": "2026-12-21T19:27:37.538563"
+      "last_seen_at": "2026-12-22T19:25:34.146250"
     },
     {
       "id": 1207929,
@@ -1160,14 +1305,14 @@
       "skills": [],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T21:16:20.923644",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1205321,
       "title": "信息技术岗",
       "company": "中华联合财产保险股份有限公司温州中心支公司",
       "brand": "中华联合财产保险股份有限公司温州中心支公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3kPveMUUTZ92xJJmi2j5S7I.gif",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/9GJHi41B4r04hPc9334ZJ8F.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=230961763565176079",
       "status": "open",
@@ -1215,14 +1360,14 @@
       "skills": [],
       "posted_at": "2026-12-11T16:00:00",
       "first_seen_at": "2026-12-11T21:04:08.425316",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1205259,
       "title": "科技信息岗-张家口市",
       "company": "张家口银行股份有限公司",
       "brand": "张家口银行",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/HVSo4fxxKTwXMKX3uXPAQ.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=230636394878341965",
       "status": "open",
@@ -1276,14 +1421,14 @@
       "skills": [],
       "posted_at": "2026-12-11T02:00:00",
       "first_seen_at": "2026-12-11T21:04:08.425316",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1205258,
       "title": "科技信息岗-万全区",
       "company": "张家口银行股份有限公司",
       "brand": "张家口银行",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/HVSo4fxxKTwXMKX3uXPAQ.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=230637469626794924",
       "status": "open",
@@ -1337,7 +1482,7 @@
       "skills": [],
       "posted_at": "2026-12-11T02:00:00",
       "first_seen_at": "2026-12-11T21:04:08.425316",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1203927,
@@ -1403,14 +1548,14 @@
       ],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T19:05:08.189091",
-      "last_seen_at": "2026-12-21T19:06:03.131071"
+      "last_seen_at": "2026-12-22T19:05:27.716726"
     },
     {
       "id": 1205705,
       "title": "27届校招-系统运维工程师(J19353)",
       "company": "金山云",
       "brand": "金山云",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1cRrLf3YJs0H1rkcIS1qa6r1.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3NkAgG4D8s7A1dSIDF352VHM.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -1462,7 +1607,7 @@
       ],
       "posted_at": "2026-12-10T08:24:31",
       "first_seen_at": "2026-12-11T23:54:56.790610",
-      "last_seen_at": "2026-12-21T21:48:33.455764"
+      "last_seen_at": "2026-12-22T21:43:51.770107"
     },
     {
       "id": 1203593,
@@ -1517,14 +1662,14 @@
       ],
       "posted_at": "2026-12-10T06:17:01",
       "first_seen_at": "2026-12-11T13:09:59.604786",
-      "last_seen_at": "2026-12-21T19:53:16.966463"
+      "last_seen_at": "2026-12-22T20:09:29.736801"
     },
     {
       "id": 1200951,
       "title": "【研发中心】2027届网络安全工程师（产品安全方向）(J24838)",
       "company": "大华股份",
       "brand": "大华",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1lXdqd2fL9jS2WQntp2CBGYg.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1hp0Nt48vxI44COD5P1Qk0BW.png",
       "company_tags": [
         "listed"
       ],
@@ -1578,7 +1723,7 @@
       ],
       "posted_at": "2026-12-09T09:00:45",
       "first_seen_at": "2026-12-09T21:12:59.254980",
-      "last_seen_at": "2026-12-21T20:22:23.399366"
+      "last_seen_at": "2026-12-22T20:36:24.299469"
     },
     {
       "id": 1199292,
@@ -1640,7 +1785,7 @@
       ],
       "posted_at": "2026-12-09T03:23:48",
       "first_seen_at": "2026-12-09T19:29:43.275539",
-      "last_seen_at": "2026-12-21T19:22:42.887766"
+      "last_seen_at": "2026-12-22T19:22:44.625343"
     },
     {
       "id": 1199293,
@@ -1706,7 +1851,7 @@
       ],
       "posted_at": "2026-12-09T03:18:16",
       "first_seen_at": "2026-12-09T19:29:43.275539",
-      "last_seen_at": "2026-12-21T19:22:42.887766"
+      "last_seen_at": "2026-12-22T19:22:44.625343"
     },
     {
       "id": 1199294,
@@ -1774,14 +1919,14 @@
       ],
       "posted_at": "2026-12-09T02:18:44",
       "first_seen_at": "2026-12-09T19:29:43.275539",
-      "last_seen_at": "2026-12-21T19:22:42.887766"
+      "last_seen_at": "2026-12-22T19:22:44.625343"
     },
     {
       "id": 1200583,
       "title": "【研发中心】2027届网络安全工程师（产品安全方向）(J24838)",
       "company": "大华股份",
       "brand": "大华",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1lXdqd2fL9jS2WQntp2CBGYg.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1hp0Nt48vxI44COD5P1Qk0BW.png",
       "company_tags": [
         "listed"
       ],
@@ -1831,14 +1976,14 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T20:45:57.190595",
-      "last_seen_at": "2026-12-21T20:40:25.046043"
+      "last_seen_at": "2026-12-22T20:42:23.666638"
     },
     {
       "id": 1198805,
       "title": "JMP-AI Security Engineer（XC）",
       "company": "博世",
       "brand": "博世",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/48cocE30inch2ndwNd2ycOw5.png",
       "company_tags": [
         "foreign"
       ],
@@ -1898,7 +2043,7 @@
       ],
       "posted_at": "2026-12-08T13:09:45",
       "first_seen_at": "2026-12-09T19:05:10.186556",
-      "last_seen_at": "2026-12-21T19:09:12.327578"
+      "last_seen_at": "2026-12-22T19:09:38.802515"
     },
     {
       "id": 1197039,
@@ -1961,7 +2106,7 @@
       ],
       "posted_at": "2026-12-08T08:51:06",
       "first_seen_at": "2026-12-08T19:30:36.609546",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1196974,
@@ -2024,14 +2169,14 @@
       ],
       "posted_at": "2026-12-08T08:51:06",
       "first_seen_at": "2026-12-08T19:29:11.868281",
-      "last_seen_at": "2026-12-21T19:21:42.334429"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1196802,
       "title": "电源维护（来宾）",
       "company": "中国电信来宾分公司",
       "brand": "中国电信来宾分公司",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Sv6mzvkPfJ1WtUUA3vDBjX.ico",
       "company_tags": [
         "soe",
         "listed"
@@ -2080,14 +2225,14 @@
       ],
       "posted_at": "2026-12-08T02:35:45",
       "first_seen_at": "2026-12-08T19:24:23.023541",
-      "last_seen_at": "2026-12-21T19:09:59.368001"
+      "last_seen_at": "2026-12-22T19:29:00.072181"
     },
     {
       "id": 1196801,
       "title": "电源维护（玉林）",
       "company": "中国电信玉林分公司",
       "brand": "中国电信玉林分公司",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Sv6mzvkPfJ1WtUUA3vDBjX.ico",
       "company_tags": [
         "soe",
         "listed"
@@ -2138,14 +2283,14 @@
       ],
       "posted_at": "2026-12-08T02:35:45",
       "first_seen_at": "2026-12-08T19:24:23.023541",
-      "last_seen_at": "2026-12-21T19:09:59.368001"
+      "last_seen_at": "2026-12-22T19:29:00.072181"
     },
     {
       "id": 1198577,
       "title": "资源管理工程师",
       "company": "快手",
       "brand": "快手",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1kD1Oc2fLGPt3wNq581rVHLT.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -2199,7 +2344,7 @@
       ],
       "posted_at": "2026-12-07T17:55:18",
       "first_seen_at": "2026-12-08T21:10:51.430924",
-      "last_seen_at": "2026-12-21T20:35:14.272639"
+      "last_seen_at": "2026-12-22T19:06:59.087338"
     },
     {
       "id": 1196425,
@@ -2255,7 +2400,7 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:05:06.870320",
-      "last_seen_at": "2026-12-21T19:06:03.131071"
+      "last_seen_at": "2026-12-22T19:05:27.716726"
     },
     {
       "id": 1195841,
@@ -2312,14 +2457,14 @@
       ],
       "posted_at": "2026-12-07T08:22:01",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1194910,
       "title": "技术文档开发助理工程师",
       "company": "徐工机械",
       "brand": "徐工",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/5tEN64gRRbP1pqmBu41cWCl.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4vJlQv1sWUUM2hlMEE1RBJ1b.png",
       "company_tags": [
         "listed"
       ],
@@ -2365,14 +2510,14 @@
       ],
       "posted_at": "2026-12-07T07:42:11",
       "first_seen_at": "2026-12-07T19:38:06.430427",
-      "last_seen_at": "2026-12-21T20:59:17.174705"
+      "last_seen_at": "2026-12-22T20:53:11.789905"
     },
     {
       "id": 1196939,
       "title": "技术文档助理工程师(J12226)",
       "company": "飞速创新",
       "brand": "飞速创新",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/44eZQY477CeO40onlZ2P6o2c.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/wEtTw27wUA92Cvvtl39QQ04.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -2422,7 +2567,7 @@
       "skills": [],
       "posted_at": "2026-12-07T02:44:47",
       "first_seen_at": "2026-12-08T19:26:59.373945",
-      "last_seen_at": "2026-12-21T21:06:52.159702"
+      "last_seen_at": "2026-12-22T21:16:52.792659"
     },
     {
       "id": 1194812,
@@ -2484,7 +2629,7 @@
       ],
       "posted_at": "2026-12-07T01:00:05",
       "first_seen_at": "2026-12-07T19:31:50.940634",
-      "last_seen_at": "2026-12-21T19:22:48.073359"
+      "last_seen_at": "2026-12-22T19:22:49.455484"
     },
     {
       "id": 1194285,
@@ -2548,14 +2693,14 @@
       ],
       "posted_at": "2026-12-07T01:00:05",
       "first_seen_at": "2026-12-07T19:04:51.047147",
-      "last_seen_at": "2026-12-21T19:05:08.707749"
+      "last_seen_at": "2026-12-22T19:04:38.184581"
     },
     {
       "id": 1194859,
       "title": "初级技术工程师（2027届校招）",
       "company": "南凌科技股份有限公司",
       "brand": "南凌科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3rApM432An0P2lQiqG1GSHQX.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/ufqVl2zOUcI2K4Xr2CExt5.png",
       "company_tags": [
         "listed"
       ],
@@ -2606,14 +2751,14 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T19:34:39.995922",
-      "last_seen_at": "2026-12-21T19:25:04.753301"
+      "last_seen_at": "2026-12-22T19:36:51.836222"
     },
     {
       "id": 1194080,
       "title": "流程数字化类(J10529)",
       "company": "益客集团",
       "brand": "益客集团",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/28Jgqx3hAW2y1SHYdA3c9PA2.png",
       "company_tags": [
         "listed"
       ],
@@ -2672,14 +2817,14 @@
       "skills": [],
       "posted_at": "2026-12-05T00:40:54",
       "first_seen_at": "2026-12-06T20:20:17.430586",
-      "last_seen_at": "2026-12-21T22:40:22.221350"
+      "last_seen_at": "2026-12-22T22:38:33.860134"
     },
     {
       "id": 1194796,
       "title": "信息运维岗",
       "company": "国家电投集团河北电力有限公司",
       "brand": "国家电投集团河北电力",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/49ZXub4iReuO3GjFNu1zeRxz.png",
       "company_tags": [
         "soe",
         "listed"
@@ -2721,14 +2866,14 @@
       "skills": [],
       "posted_at": "2026-12-04T16:00:00",
       "first_seen_at": "2026-12-07T19:30:47.300101",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1194716,
       "title": "信息运维岗",
       "company": "国家电投集团河北电力有限公司",
       "brand": "国家电投集团河北电力",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/49ZXub4iReuO3GjFNu1zeRxz.png",
       "company_tags": [
         "soe",
         "listed"
@@ -2770,7 +2915,7 @@
       "skills": [],
       "posted_at": "2026-12-04T16:00:00",
       "first_seen_at": "2026-12-07T19:29:14.406699",
-      "last_seen_at": "2026-12-21T19:21:42.334429"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1195858,
@@ -2829,7 +2974,7 @@
       ],
       "posted_at": "2026-12-04T11:11:36",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1192825,
@@ -2874,14 +3019,14 @@
       ],
       "posted_at": "2026-12-04T08:30:00",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1193365,
       "title": "运维工程师",
       "company": "好未来集团",
       "brand": "好未来集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MEWRw1Uf2rC2GYask4bMvHz.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1sk84y4yJefN3fDgRMixyB3.png",
       "company_tags": [
         "listed"
       ],
@@ -2922,7 +3067,7 @@
       "title": "IT工程师",
       "company": "江苏永鼎股份有限公司",
       "brand": "江苏永鼎",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wzilH2qN8l14rxhj13c3pcY.png",
       "company_tags": [
         "listed"
       ],
@@ -2971,7 +3116,7 @@
       ],
       "posted_at": "2026-12-04T02:58:04",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1192465,
@@ -3026,14 +3171,14 @@
       "skills": [],
       "posted_at": "2026-12-04T02:36:17",
       "first_seen_at": "2026-12-04T20:04:52.401411",
-      "last_seen_at": "2026-12-21T20:15:30.838269"
+      "last_seen_at": "2026-12-22T20:30:50.834148"
     },
     {
       "id": 1192686,
       "title": "调试工程师",
       "company": "卡斯柯信号有限公司",
       "brand": "卡斯柯信号",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4463Cf3RzDkP34UokW14cH64.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4mckSqRv6Yr3MVdK644gbhy.png",
       "company_tags": [
         "foreign"
       ],
@@ -3080,7 +3225,7 @@
       "skills": [],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1190064,
@@ -3138,14 +3283,14 @@
       ],
       "posted_at": "2026-12-03T10:47:49",
       "first_seen_at": "2026-12-03T18:37:07.263072",
-      "last_seen_at": "2026-12-21T21:44:23.193111"
+      "last_seen_at": "2026-12-22T21:36:23.388913"
     },
     {
       "id": 1191410,
       "title": "校招-应用软件支持工程师（英语方向）",
       "company": "联友科技",
       "brand": "联友科技",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/PqcbV4tXjUC1HGg6trmgxf.png",
       "company_tags": [],
       "url": "https://szly.zhiye.com/campus/detail?jobAdId=ffaf4117-7a72-46d8-96b6-855d49458b53",
       "status": "open",
@@ -3197,7 +3342,7 @@
       ],
       "posted_at": "2026-12-03T09:16:56",
       "first_seen_at": "2026-12-03T19:46:34.868230",
-      "last_seen_at": "2026-12-21T22:18:53.583019"
+      "last_seen_at": "2026-12-22T22:18:32.301874"
     },
     {
       "id": 1184269,
@@ -3267,7 +3412,7 @@
       ],
       "posted_at": "2026-12-03T03:11:25",
       "first_seen_at": "2026-12-03T16:07:22.613991",
-      "last_seen_at": "2026-12-21T19:07:04.890131"
+      "last_seen_at": "2026-12-22T19:07:45.167117"
     },
     {
       "id": 1192802,
@@ -3322,14 +3467,14 @@
       ],
       "posted_at": "2026-12-02T08:53:18",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1189101,
       "title": "2027届-本科-IT专员-北京",
       "company": "康龙化成（成都）临床研究服务有限公司",
       "brand": "康龙化成临床研究服务",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Il6WO2zTKaf4lkRda1VxNLe.webp",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3TSwl9ByUUa3VHFjr31EYi6.png",
       "company_tags": [
         "listed"
       ],
@@ -3379,7 +3524,7 @@
       ],
       "posted_at": "2026-12-02T06:08:06",
       "first_seen_at": "2026-12-03T18:04:33.652295",
-      "last_seen_at": "2026-12-21T20:23:16.617683"
+      "last_seen_at": "2026-12-22T20:17:52.920829"
     },
     {
       "id": 1186550,
@@ -3435,7 +3580,7 @@
       ],
       "posted_at": "2026-12-01T23:00:09.716000",
       "first_seen_at": "2026-12-03T16:51:20.412335",
-      "last_seen_at": "2026-12-21T19:36:20.362140"
+      "last_seen_at": "2026-12-22T19:36:17.406980"
     },
     {
       "id": 1186787,
@@ -3502,7 +3647,7 @@
       ],
       "posted_at": "2026-12-01T06:38:52",
       "first_seen_at": "2026-12-03T17:07:51.913545",
-      "last_seen_at": "2026-12-21T20:15:30.838269"
+      "last_seen_at": "2026-12-22T20:30:50.834148"
     },
     {
       "id": 1191375,
@@ -3563,14 +3708,14 @@
       ],
       "posted_at": "2026-12-01T02:21:52",
       "first_seen_at": "2026-12-03T19:42:53.267646",
-      "last_seen_at": "2026-12-21T22:29:16.992751"
+      "last_seen_at": "2026-12-22T22:28:34.398788"
     },
     {
       "id": 1187755,
       "title": "配置工程师(J12244)",
       "company": "飞速创新",
       "brand": "飞速创新",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/44eZQY477CeO40onlZ2P6o2c.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/wEtTw27wUA92Cvvtl39QQ04.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -3624,7 +3769,7 @@
       ],
       "posted_at": "2026-12-01T01:45:38",
       "first_seen_at": "2026-12-03T17:48:30.835322",
-      "last_seen_at": "2026-12-21T21:06:52.159702"
+      "last_seen_at": "2026-12-22T21:16:52.792659"
     },
     {
       "id": 1186221,
@@ -3687,7 +3832,7 @@
       ],
       "posted_at": "2026-12-01T01:38:21.023000",
       "first_seen_at": "2026-12-03T16:37:58.761779",
-      "last_seen_at": "2026-12-21T19:27:16.183705"
+      "last_seen_at": "2026-12-22T19:25:13.730560"
     },
     {
       "id": 1186227,
@@ -3748,7 +3893,7 @@
       ],
       "posted_at": "2026-12-01T01:06:50.248000",
       "first_seen_at": "2026-12-03T16:37:58.761779",
-      "last_seen_at": "2026-12-21T19:27:16.183705"
+      "last_seen_at": "2026-12-22T19:25:13.730560"
     },
     {
       "id": 1186230,
@@ -3816,7 +3961,7 @@
       ],
       "posted_at": "2026-12-01T01:00:22.110000",
       "first_seen_at": "2026-12-03T16:37:58.761779",
-      "last_seen_at": "2026-12-21T19:27:16.183705"
+      "last_seen_at": "2026-12-22T19:25:13.730560"
     },
     {
       "id": 1186232,
@@ -3879,7 +4024,7 @@
       ],
       "posted_at": "2026-12-01T00:41:16.602000",
       "first_seen_at": "2026-12-03T16:37:58.761779",
-      "last_seen_at": "2026-12-21T19:27:16.183705"
+      "last_seen_at": "2026-12-22T19:25:13.730560"
     },
     {
       "id": 1184961,
@@ -3939,14 +4084,14 @@
       ],
       "posted_at": "2026-11-30T18:27:59.365000",
       "first_seen_at": "2026-12-03T16:11:38.968709",
-      "last_seen_at": "2026-12-21T19:10:16.289244"
+      "last_seen_at": "2026-12-22T19:12:42.090862"
     },
     {
       "id": 1182315,
       "title": "智算工程师",
       "company": "中邮建技术有限公司",
       "brand": "中邮建技术",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1hHRO914OwmU2L8lIks1iKG.png",
       "company_tags": [
         "listed"
       ],
@@ -3995,7 +4140,7 @@
       ],
       "posted_at": "2026-11-30T16:17:07",
       "first_seen_at": "2026-11-30T20:38:49.374566",
-      "last_seen_at": "2026-12-21T19:19:40.928312"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1188721,
@@ -4052,7 +4197,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1183309,
@@ -4119,14 +4264,14 @@
       ],
       "posted_at": "2026-11-30T14:53:25",
       "first_seen_at": "2026-11-30T22:03:31.869582",
-      "last_seen_at": "2026-12-21T21:48:22.737758"
+      "last_seen_at": "2026-12-22T21:42:22.644368"
     },
     {
       "id": 1183017,
       "title": "运维服务岗位（公司本部）",
       "company": "哈尔滨电机厂有限责任公司",
       "brand": "哈尔滨电机厂",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3YxutnyjSIJ2vSRq0pP3Ey.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1v3bng17mmTDuxEyE41ATmY.png",
       "company_tags": [
         "soe"
       ],
@@ -4178,14 +4323,14 @@
       ],
       "posted_at": "2026-11-30T13:12:03",
       "first_seen_at": "2026-11-30T21:29:03.122434",
-      "last_seen_at": "2026-12-21T19:11:10.125757"
+      "last_seen_at": "2026-12-22T19:11:11.932720"
     },
     {
       "id": 1183715,
       "title": "湖北交付工程师(J11692)",
       "company": "新点软件",
       "brand": "新点软件",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3NWwYH2fWnEr3WYXwE2VuNSb.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2xT6bY3flwqm1QcPVw4wAxGI.png",
       "company_tags": [
         "listed"
       ],
@@ -4232,7 +4377,7 @@
       ],
       "posted_at": "2026-11-30T08:37:16",
       "first_seen_at": "2026-11-30T23:08:51.372145",
-      "last_seen_at": "2026-12-21T20:54:36.585989"
+      "last_seen_at": "2026-12-22T21:08:36.866391"
     },
     {
       "id": 1180298,
@@ -4287,14 +4432,14 @@
       ],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T19:00:18.136778",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1179259,
       "title": "运维工程师(J11417)",
       "company": "绿源集团控股",
       "brand": "绿源集团控股",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3xVI6xCCPkB2Z7j0A4gd6BT.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wwehc1nf52x2zAuLE47ACxd.png",
       "company_tags": [
         "listed"
       ],
@@ -4348,14 +4493,14 @@
       ],
       "posted_at": "2026-11-27T16:33:43",
       "first_seen_at": "2026-11-27T22:54:04.962060",
-      "last_seen_at": "2026-12-21T21:53:07.079290"
+      "last_seen_at": "2026-12-22T21:48:38.207992"
     },
     {
       "id": 1183219,
       "title": "数智技术研发岗（网络安全）",
       "company": "中国卫通集团股份有限公司",
       "brand": "中国卫通集团",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/141xYvAbWId2ogGL914c1t9.png",
       "company_tags": [
         "soe",
         "listed"
@@ -4427,14 +4572,14 @@
       ],
       "posted_at": "2026-11-27T00:00:00",
       "first_seen_at": "2026-11-30T21:40:06.355847",
-      "last_seen_at": "2026-12-21T19:01:24.956676"
+      "last_seen_at": "2026-12-22T19:01:27.824223"
     },
     {
       "id": 1182825,
       "title": "数智技术研发岗（网络安全）",
       "company": "中国卫通集团股份有限公司",
       "brand": "中国卫通集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3ovoSJ4yLHMa32Nhnh1x8vPw.svg",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/lKKbA2UAeHK24FUtH1QZhy3.png",
       "company_tags": [
         "soe",
         "listed"
@@ -4506,7 +4651,7 @@
       ],
       "posted_at": "2026-11-27T00:00:00",
       "first_seen_at": "2026-11-30T21:14:51.661800",
-      "last_seen_at": "2026-12-21T19:22:42.887766"
+      "last_seen_at": "2026-12-22T19:22:44.625343"
     },
     {
       "id": 1174013,
@@ -4569,7 +4714,7 @@
       ],
       "posted_at": "2026-11-26T16:00:00",
       "first_seen_at": "2026-11-26T19:00:20.963373",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1172126,
@@ -4624,7 +4769,7 @@
       "skills": [],
       "posted_at": "2026-11-26T12:00:00",
       "first_seen_at": "2026-11-25T20:31:36.822808",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1172109,
@@ -4679,7 +4824,7 @@
       "skills": [],
       "posted_at": "2026-11-26T12:00:00",
       "first_seen_at": "2026-11-25T20:30:45.202912",
-      "last_seen_at": "2026-12-21T19:21:42.334429"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1175566,
@@ -4738,7 +4883,7 @@
       ],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T21:06:06.089202",
-      "last_seen_at": "2026-12-21T19:09:43.814483"
+      "last_seen_at": "2026-12-22T19:09:39.553546"
     },
     {
       "id": 1175556,
@@ -4797,7 +4942,7 @@
       ],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T21:03:58.642259",
-      "last_seen_at": "2026-12-21T19:09:11.693536"
+      "last_seen_at": "2026-12-22T19:09:05.376830"
     },
     {
       "id": 1175169,
@@ -4856,7 +5001,7 @@
       ],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T20:28:47.671991",
-      "last_seen_at": "2026-12-21T19:07:10.902003"
+      "last_seen_at": "2026-12-22T19:07:02.115617"
     },
     {
       "id": 1173560,
@@ -4915,7 +5060,7 @@
       ],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T19:00:20.963373",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1173539,
@@ -4965,7 +5110,7 @@
       "skills": [],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T19:00:20.963373",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1172487,
@@ -5026,7 +5171,7 @@
       ],
       "posted_at": "2026-11-25T00:00:00",
       "first_seen_at": "2026-11-25T20:59:11.170783",
-      "last_seen_at": "2026-12-21T19:11:30.698331"
+      "last_seen_at": "2026-12-22T19:11:32.526366"
     },
     {
       "id": 1172481,
@@ -5088,7 +5233,7 @@
       ],
       "posted_at": "2026-11-25T00:00:00",
       "first_seen_at": "2026-11-25T20:58:16.121378",
-      "last_seen_at": "2026-12-21T19:09:52.175435"
+      "last_seen_at": "2026-12-22T19:09:48.947943"
     },
     {
       "id": 1172478,
@@ -5150,14 +5295,14 @@
       ],
       "posted_at": "2026-11-25T00:00:00",
       "first_seen_at": "2026-11-25T20:57:10.007130",
-      "last_seen_at": "2026-12-21T19:09:43.814483"
+      "last_seen_at": "2026-12-22T19:09:39.553546"
     },
     {
       "id": 1172265,
       "title": "IT\\网络运维、安全",
       "company": "新疆中远海运物流供应链有限公司",
       "brand": "新疆中远海运物流供应链",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/lB0gSiTz3cskYp4tTc1F.png",
       "company_tags": [
         "soe"
       ],
@@ -5208,14 +5353,14 @@
       ],
       "posted_at": "2026-11-25T00:00:00",
       "first_seen_at": "2026-11-25T20:35:23.919842",
-      "last_seen_at": "2026-12-21T19:06:03.131071"
+      "last_seen_at": "2026-12-22T19:05:27.716726"
     },
     {
       "id": 1171737,
       "title": "数字技术",
       "company": "中国金融信息中心（上海）有限公司",
       "brand": "中国金融信息中心",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DgZ5Q7YlEn4fUVeC4lUg7K.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
       "company_tags": [
         "soe",
         "listed"
@@ -5276,7 +5421,7 @@
       "title": "网络运维工程师",
       "company": "平安集团",
       "brand": "中国平安",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/19eU062Lch9i4cHFoG4A0mSI.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2QE0wb3iS9dY3xwaeEN9XxT.png",
       "company_tags": [
         "listed"
       ],
@@ -5330,14 +5475,14 @@
       ],
       "posted_at": "2026-11-24T16:57:52",
       "first_seen_at": "2026-11-24T19:07:09.093579",
-      "last_seen_at": "2026-12-21T20:53:14.040452"
+      "last_seen_at": "2026-12-22T20:39:08.394436"
     },
     {
       "id": 1167474,
       "title": "主机运维工程师",
       "company": "平安集团",
       "brand": "中国平安",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/19eU062Lch9i4cHFoG4A0mSI.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2QE0wb3iS9dY3xwaeEN9XxT.png",
       "company_tags": [
         "listed"
       ],
@@ -5393,14 +5538,14 @@
       ],
       "posted_at": "2026-11-24T16:55:17",
       "first_seen_at": "2026-11-24T19:07:09.093579",
-      "last_seen_at": "2026-12-21T20:53:14.040452"
+      "last_seen_at": "2026-12-22T20:39:08.394436"
     },
     {
       "id": 1167475,
       "title": "应用运维工程师",
       "company": "平安集团",
       "brand": "中国平安",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/19eU062Lch9i4cHFoG4A0mSI.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2QE0wb3iS9dY3xwaeEN9XxT.png",
       "company_tags": [
         "listed"
       ],
@@ -5455,7 +5600,7 @@
       ],
       "posted_at": "2026-11-24T16:52:25",
       "first_seen_at": "2026-11-24T19:07:09.093579",
-      "last_seen_at": "2026-12-21T20:53:14.040452"
+      "last_seen_at": "2026-12-22T20:39:08.394436"
     },
     {
       "id": 1169456,
@@ -5516,14 +5661,14 @@
       ],
       "posted_at": "2026-11-24T13:37:56",
       "first_seen_at": "2026-11-24T22:06:26.006664",
-      "last_seen_at": "2026-12-21T21:44:23.193111"
+      "last_seen_at": "2026-12-22T21:36:23.388913"
     },
     {
       "id": 1168950,
       "title": "2027届-硕士-容器平台运维工程师（成都）",
       "company": "康龙化成（成都）临床研究服务有限公司",
       "brand": "康龙化成临床研究服务",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Il6WO2zTKaf4lkRda1VxNLe.webp",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3TSwl9ByUUa3VHFjr31EYi6.png",
       "company_tags": [
         "listed"
       ],
@@ -5589,7 +5734,7 @@
       ],
       "posted_at": "2026-11-24T11:22:40",
       "first_seen_at": "2026-11-24T21:10:06.229140",
-      "last_seen_at": "2026-12-21T20:23:16.617683"
+      "last_seen_at": "2026-12-22T20:17:52.920829"
     },
     {
       "id": 1169430,
@@ -5651,7 +5796,7 @@
       ],
       "posted_at": "2026-11-24T11:22:33",
       "first_seen_at": "2026-11-24T22:05:02.523156",
-      "last_seen_at": "2026-12-21T20:36:47.319782"
+      "last_seen_at": "2026-12-22T20:50:49.857124"
     },
     {
       "id": 1166658,
@@ -5770,14 +5915,14 @@
       ],
       "posted_at": "2026-11-24T09:35:18",
       "first_seen_at": "2026-11-24T19:04:07.808532",
-      "last_seen_at": "2026-12-21T20:37:16.176642"
+      "last_seen_at": "2026-12-22T20:44:46.028275"
     },
     {
       "id": 1167276,
       "title": "交付运维工程师（杭州）",
       "company": "天翼视联科技股份有限公司",
       "brand": "天翼视联科技",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Sv6mzvkPfJ1WtUUA3vDBjX.ico",
       "company_tags": [
         "soe",
         "listed"
@@ -5827,14 +5972,14 @@
       ],
       "posted_at": "2026-11-24T09:35:18",
       "first_seen_at": "2026-11-24T19:02:40.651334",
-      "last_seen_at": "2026-12-21T19:09:59.368001"
+      "last_seen_at": "2026-12-22T19:29:00.072181"
     },
     {
       "id": 1168205,
       "title": "技术人员",
       "company": "新华社",
       "brand": "新华社",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DgZ5Q7YlEn4fUVeC4lUg7K.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
       "company_tags": [
         "soe",
         "listed"
@@ -5896,7 +6041,7 @@
       "title": "技术人员",
       "company": "新华社",
       "brand": "新华社",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DgZ5Q7YlEn4fUVeC4lUg7K.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
       "company_tags": [
         "soe",
         "listed"
@@ -5949,7 +6094,7 @@
       "title": "技术人员",
       "company": "新华社",
       "brand": "新华社",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DgZ5Q7YlEn4fUVeC4lUg7K.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
       "company_tags": [
         "soe",
         "listed"
@@ -6008,7 +6153,7 @@
       "title": "IT技术工程师(浙江）",
       "company": "超聚变",
       "brand": "超聚变",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1TzIk93Rcr2J31fDiE2hn5Hr.webp",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2ALuK74spr6S14KU8A3AJHm9.png",
       "company_tags": [
         "unicorn",
         "foreign",
@@ -6051,14 +6196,14 @@
       "skills": [],
       "posted_at": "2026-11-24T00:00:00",
       "first_seen_at": "2026-11-24T19:14:49.002709",
-      "last_seen_at": "2026-12-21T19:50:57.854493"
+      "last_seen_at": "2026-12-22T20:34:52.418775"
     },
     {
       "id": 1167574,
       "title": "IT技术工程师(广州）",
       "company": "超聚变",
       "brand": "超聚变",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1TzIk93Rcr2J31fDiE2hn5Hr.webp",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2ALuK74spr6S14KU8A3AJHm9.png",
       "company_tags": [
         "unicorn",
         "foreign",
@@ -6107,336 +6252,7 @@
       ],
       "posted_at": "2026-11-24T00:00:00",
       "first_seen_at": "2026-11-24T19:14:49.002709",
-      "last_seen_at": "2026-12-21T19:50:57.854493"
-    },
-    {
-      "id": 1164617,
-      "title": "27届-部署工程师",
-      "company": "华曦达",
-      "brand": "华曦达",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1HXUL32EZqxU3blvQw4tSoid.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://job.sdmctech.com/campus/detail?jobAdId=21f93998-1819-45b8-b709-a58a44306b83",
-      "status": "open",
-      "cities": [
-        "深圳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "深圳"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "运维/技术支持",
-      "category_l3": "运维开发工程师",
-      "education_min": null,
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "通信",
-        "半导体/电子"
-      ],
-      "majors": [
-        "电子信息类",
-        "通信工程",
-        "计算机类",
-        "计算机科学与技术",
-        "软件工程",
-        "网络工程"
-      ],
-      "graduation_requirement": "27届-部署工程师\n计算机、软件工程、电子信息、通信、网络工程等相关专业应届毕业生。",
-      "major_requirement": "计算机、软件工程、电子信息、通信、网络工程等相关专业应届毕业生。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Linux 开发环境",
-        "C/C++",
-        "Python",
-        "Go",
-        "Java",
-        "计算机体系结构",
-        "操作系统",
-        "并行计算",
-        "分布式系统",
-        "后端开发",
-        "云原生基础设施"
-      ],
-      "posted_at": "2026-11-23T15:25:11",
-      "first_seen_at": "2026-11-23T19:46:33.656819",
-      "last_seen_at": "2026-12-21T19:05:40.546232"
-    },
-    {
-      "id": 1163490,
-      "title": "技术支持工程师",
-      "company": "深圳市科皓信息技术有限公司",
-      "brand": "深圳市科皓信息技术",
-      "company_logo_url": null,
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=228256590694714526",
-      "status": "open",
-      "cities": [
-        "南昌"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江西",
-          "city": "南昌"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "运维/技术支持",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "计算机科学与技术",
-        "软件工程",
-        "网络工程",
-        "物联网工程",
-        "数据科学与大数据技术",
-        "信息管理与信息系统"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "信息管理与信息系统 计算机科学与技术 软件工程 网络工程 物联网工程 数据科学与大数据技术；本科及以上学历，专业相关",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 5000,
-      "salary_max": 8000,
-      "skills": [],
-      "posted_at": "2026-11-23T00:00:00",
-      "first_seen_at": "2026-11-23T19:00:18.922099",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
-    },
-    {
-      "id": 1162706,
-      "title": "系统运维工程师",
-      "company": "江药集团有限公司",
-      "brand": "江药集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/wxTaM2R5jeJ1CDoRiAl9ZC.ico",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=228256614652578974",
-      "status": "open",
-      "cities": [
-        "南昌"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江西",
-          "city": "南昌"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "运维/技术支持",
-      "category_l3": "运维工程师",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [],
-      "graduation_requirement": "应届生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 3000,
-      "salary_max": 4500,
-      "skills": [
-        "Oracle、MySQL等常用数据库操作",
-        "自动化运维能力",
-        "脚本编写能力",
-        "网络设备维护和规划能力",
-        "各种操作系统的安装、部署和运维"
-      ],
-      "posted_at": "2026-11-23T00:00:00",
-      "first_seen_at": "2026-11-22T19:00:23.157948",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
-    },
-    {
-      "id": 1162687,
-      "title": "信息化管培生",
-      "company": "江西佳时特数控股份有限公司",
-      "brand": "江西佳时特数控",
-      "company_logo_url": null,
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=228256620071619742",
-      "status": "open",
-      "cities": [
-        "南昌"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江西",
-          "city": "南昌"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "运维/技术支持",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [
-        "计算机类"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "计算机、软件开发等专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 6000,
-      "salary_max": 11000,
-      "skills": [],
-      "posted_at": "2026-11-23T00:00:00",
-      "first_seen_at": "2026-11-22T19:00:23.157948",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
-    },
-    {
-      "id": 1162641,
-      "title": "信息员",
-      "company": "江西省政大检测有限公司",
-      "brand": "江西省政大检测",
-      "company_logo_url": null,
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=228256606867950750",
-      "status": "open",
-      "cities": [
-        "南昌"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江西",
-          "city": "南昌"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "运维/技术支持",
-      "category_l3": "IT技术支持",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [
-        "计算机类"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "计算机相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 8000,
-      "salary_max": 12000,
-      "skills": [
-        "计算机及网络运维"
-      ],
-      "posted_at": "2026-11-23T00:00:00",
-      "first_seen_at": "2026-11-22T19:00:23.157948",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
-    },
-    {
-      "id": 1162640,
-      "title": "信息部人员",
-      "company": "江西省政大检测有限公司",
-      "brand": "江西省政大检测",
-      "company_logo_url": null,
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=228256607153163422",
-      "status": "open",
-      "cities": [
-        "南昌"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江西",
-          "city": "南昌"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "运维/技术支持",
-      "category_l3": "运维工程师",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [
-        "计算机类"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "本科以上学历、计算机相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 8000,
-      "salary_max": 10000,
-      "skills": [
-        "计算机及网络运维"
-      ],
-      "posted_at": "2026-11-23T00:00:00",
-      "first_seen_at": "2026-11-22T19:00:23.157948",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:34:52.418775"
     }
   ]
 }
