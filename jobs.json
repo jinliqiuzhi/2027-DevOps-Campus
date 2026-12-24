@@ -1,7 +1,662 @@
 {
-  "updated": "2026-12-23",
-  "from": "2026-11-24",
+  "updated": "2026-12-24",
+  "from": "2026-11-25",
   "jobs": [
+    {
+      "id": 1221960,
+      "title": "网络安全方向博士后",
+      "company": "中国联通总部",
+      "brand": "中国联通",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/EBcTz3hycnF7H4ta5OWOS.png",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=232697885815212428",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "运维/技术支持",
+      "category_l3": "网络安全",
+      "education_min": "phd",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "计算机类",
+        "信息安全",
+        "网络空间安全"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "取得计算机、网络空间安全和信息安全等相关专业博士研究生学历",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "网络数据获取",
+        "网络协议分析",
+        "网络系统结构",
+        "TCP/IP、HTTP等网络协议",
+        "IPv6、BGP和RPKI等协议和框架",
+        "网络安全、信息安全、算力网络等相关关键技术",
+        "大学英语六级（CET‑6）证书",
+        "英语听说读写能力"
+      ],
+      "posted_at": "2026-12-23T07:25:48",
+      "first_seen_at": "2026-12-23T19:24:22.316761",
+      "last_seen_at": "2026-12-23T19:25:30.848879"
+    },
+    {
+      "id": 1221948,
+      "title": "网络安全方向博士后",
+      "company": "中国联通总部",
+      "brand": "中国联通",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/EBcTz3hycnF7H4ta5OWOS.png",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=232697885815212428",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "运维/技术支持",
+      "category_l3": "网络安全",
+      "education_min": "phd",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "计算机类",
+        "信息安全",
+        "网络空间安全"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "取得计算机、网络空间安全和信息安全等相关专业博士研究生学历",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "网络数据获取",
+        "网络协议分析",
+        "网络系统结构",
+        "TCP/IP、HTTP等网络协议",
+        "IPv6、BGP和RPKI等协议和框架",
+        "网络安全、信息安全、算力网络等相关关键技术",
+        "大学英语六级（CET‑6）证书",
+        "英语听说读写能力"
+      ],
+      "posted_at": "2026-12-23T07:25:48",
+      "first_seen_at": "2026-12-23T19:23:47.252411",
+      "last_seen_at": "2026-12-23T19:39:29.793241"
+    },
+    {
+      "id": 1221842,
+      "title": "网络安全方向博士后",
+      "company": "中国联通总部",
+      "brand": "中国联通",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/EBcTz3hycnF7H4ta5OWOS.png",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=232697885815212428",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "运维/技术支持",
+      "category_l3": "网络安全",
+      "education_min": "phd",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "计算机类",
+        "信息安全",
+        "网络空间安全"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "取得计算机、网络空间安全和信息安全等相关专业博士研究生学历",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "网络数据获取",
+        "网络协议分析",
+        "网络系统结构",
+        "TCP/IP、HTTP等网络协议",
+        "IPv6、BGP和RPKI等协议和框架",
+        "网络安全、信息安全、算力网络等相关关键技术",
+        "大学英语六级（CET‑6）证书",
+        "英语听说读写能力"
+      ],
+      "posted_at": "2026-12-23T07:25:48",
+      "first_seen_at": "2026-12-23T19:21:04.882829",
+      "last_seen_at": "2026-12-23T20:06:37.077690"
+    },
+    {
+      "id": 1221983,
+      "title": "网络安全与运维管理工程师",
+      "company": "国家电投集团钍基能源科技有限公司",
+      "brand": "国家电投集团钍基能源科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3BzvuVC1X6RaUnhh2n3cqH.ico",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232690826784803211",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "运维/技术支持",
+      "category_l3": "网络安全",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "电子信息类",
+        "计算机科学与技术",
+        "软件工程",
+        "网络空间安全",
+        "公安技术类"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "计算机科学与技术、软件工程、公安技术、网络空间安全、电子信息类相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "网络安全技术防护",
+        "安全加固",
+        "等级保护测评",
+        "合规整改",
+        "漏洞治理",
+        "安全事件应急响应",
+        "信息化项目安全评审",
+        "上线前安全检查",
+        "网络、服务器、存储、云平台等日常运维",
+        "故障处理",
+        "灾备体系建设",
+        "业务连续性管理",
+        "数据备份",
+        "恢复验证",
+        "应急演练",
+        "IT资产与软件授权管理",
+        "软件正版化检查及授权合规管理",
+        "运维文档及相关体系文件的编写"
+      ],
+      "posted_at": "2026-12-23T06:15:41",
+      "first_seen_at": "2026-12-23T19:24:58.531426",
+      "last_seen_at": "2026-12-23T19:33:32.989565"
+    },
+    {
+      "id": 1221866,
+      "title": "网络安全与运维管理工程师",
+      "company": "国家电投集团钍基能源科技有限公司",
+      "brand": "国家电投集团钍基能源科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3BzvuVC1X6RaUnhh2n3cqH.ico",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232690826784803211",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "运维/技术支持",
+      "category_l3": "网络安全",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "电子信息类",
+        "计算机科学与技术",
+        "软件工程",
+        "网络空间安全",
+        "公安技术类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "计算机科学与技术、软件工程、公安技术、网络空间安全、电子信息类相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "网络安全体系建设与运行",
+        "网络安全技术防护",
+        "安全监测值守",
+        "安全加固",
+        "等级保护测评与合规整改",
+        "隐患排查",
+        "漏洞治理",
+        "安全事件应急响应",
+        "信息化项目安全评审",
+        "上线前安全检查",
+        "数智化基础设施（网络、服务器、存储、云平台等）的日常运维、监控巡检与故障处理",
+        "软硬件的采购、部署与维护",
+        "统建平台系统的日常运维与运行保障",
+        "安全管理与运维服务相关系统、平台的建设与维护",
+        "灾备体系建设与业务连续性管理",
+        "数据备份",
+        "恢复验证",
+        "应急演练",
+        "IT资产与软件授权管理",
+        "资产台账维护",
+        "软件正版化检查",
+        "授权合规管理",
+        "服务台与技术支持",
+        "运维文档及相关体系文件的编写",
+        "安全培训",
+        "成果验收"
+      ],
+      "posted_at": "2026-12-23T06:15:41",
+      "first_seen_at": "2026-12-23T19:21:41.571843",
+      "last_seen_at": "2026-12-23T19:22:45.794295"
+    },
+    {
+      "id": 1223367,
+      "title": "放映技术工程师（济南）",
+      "company": "儒意电影",
+      "brand": "儒意电影",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/12BF5l4ilt3W3Ceiqg1XavoT.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://ruyifilm.zhiye.com/campus/detail?jobAdId=1b2fcf7a-1fdc-46bc-9a6e-42048cb7e7ca",
+      "status": "open",
+      "cities": [
+        "济南"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": "济南"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "运维/技术支持",
+      "category_l3": "IT技术支持",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "传媒/文娱"
+      ],
+      "majors": [
+        "通信工程",
+        "自动化",
+        "计算机类",
+        "计算机科学与技术"
+      ],
+      "graduation_requirement": "2027届应届毕业生，计算机、通信、网络、自动化等相关专业；",
+      "major_requirement": "计算机、通信、网络、自动化等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 5000,
+      "salary_max": 8000,
+      "skills": [
+        "计算机操作",
+        "Office办公软件",
+        "操作系统",
+        "网络基础"
+      ],
+      "posted_at": "2026-12-23T06:14:11",
+      "first_seen_at": "2026-12-23T22:04:23.330856",
+      "last_seen_at": "2026-12-23T22:05:33.109843"
+    },
+    {
+      "id": 1223368,
+      "title": "放映技术工程师（成都）",
+      "company": "儒意电影",
+      "brand": "儒意电影",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/12BF5l4ilt3W3Ceiqg1XavoT.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://ruyifilm.zhiye.com/campus/detail?jobAdId=f60f2f7b-fd90-4c6b-bbc3-7684dfc7a17a",
+      "status": "open",
+      "cities": [
+        "成都"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "四川",
+          "city": "成都"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "运维/技术支持",
+      "category_l3": "IT技术支持",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "传媒/文娱"
+      ],
+      "majors": [
+        "通信工程",
+        "自动化",
+        "计算机类",
+        "计算机科学与技术"
+      ],
+      "graduation_requirement": "2027届应届毕业生，计算机、通信、网络、自动化等相关专业；",
+      "major_requirement": "计算机、通信、网络、自动化等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "计算机操作",
+        "Office办公软件",
+        "操作系统",
+        "网络基础"
+      ],
+      "posted_at": "2026-12-23T06:10:19",
+      "first_seen_at": "2026-12-23T22:04:23.330856",
+      "last_seen_at": "2026-12-23T22:05:42.299517"
+    },
+    {
+      "id": 1223369,
+      "title": "放映技术工程师（西安）",
+      "company": "儒意电影",
+      "brand": "儒意电影",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/12BF5l4ilt3W3Ceiqg1XavoT.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://ruyifilm.zhiye.com/campus/detail?jobAdId=11bcb33f-d746-49fc-ad0e-58ba8689c9e3",
+      "status": "open",
+      "cities": [
+        "西安"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "陕西",
+          "city": "西安"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "运维/技术支持",
+      "category_l3": "运维工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "传媒/文娱"
+      ],
+      "majors": [
+        "通信工程",
+        "自动化",
+        "计算机类"
+      ],
+      "graduation_requirement": "2027届应届毕业生，计算机、通信、网络、自动化等相关专业",
+      "major_requirement": "2027届应届毕业生，计算机、通信、网络、自动化等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 5000,
+      "salary_max": 8000,
+      "skills": [
+        "计算机操作",
+        "Office办公软件",
+        "操作系统",
+        "网络基础"
+      ],
+      "posted_at": "2026-12-23T02:47:15",
+      "first_seen_at": "2026-12-23T22:04:23.330856",
+      "last_seen_at": "2026-12-23T22:05:34.509297"
+    },
+    {
+      "id": 1223370,
+      "title": "放映技术工程师（武汉）",
+      "company": "儒意电影",
+      "brand": "儒意电影",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/12BF5l4ilt3W3Ceiqg1XavoT.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://ruyifilm.zhiye.com/campus/detail?jobAdId=8c6805c0-32d5-4faf-a58d-ad897c608723",
+      "status": "open",
+      "cities": [
+        "武汉"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖北",
+          "city": "武汉"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "运维/技术支持",
+      "category_l3": "IT技术支持",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "传媒/文娱"
+      ],
+      "majors": [
+        "通信工程",
+        "自动化",
+        "计算机类",
+        "网络工程"
+      ],
+      "graduation_requirement": "2027届应届毕业生，计算机、通信、网络、自动化等相关专业；",
+      "major_requirement": "计算机、通信、网络、自动化等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 5000,
+      "salary_max": 8000,
+      "skills": [
+        "计算机操作及Office办公软件",
+        "操作系统和网络基础"
+      ],
+      "posted_at": "2026-12-23T02:45:55",
+      "first_seen_at": "2026-12-23T22:04:23.330856",
+      "last_seen_at": "2026-12-23T22:05:38.336789"
+    },
+    {
+      "id": 1223299,
+      "title": "校招—车云系统工程师(J18637)",
+      "company": "零跑汽车",
+      "brand": "零跑汽车",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Detq7ryVOL1JPEKa2hW6n3.ico",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://leapmotor.zhiye.com/campus/detail?jobAdId=f11adfa1-b2bb-4fa0-a7c0-30b59ffd1311",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "运维/技术支持",
+      "category_l3": "系统工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "车辆工程",
+        "电子信息类",
+        "通信工程",
+        "计算机类"
+      ],
+      "graduation_requirement": "2027 届本科及以上学历，车辆工程、通信工程、计算机、电子信息等工科类专业；",
+      "major_requirement": "车辆工程、通信工程、计算机、电子信息等工科类专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "汽车电子产品",
+        "车联网、物联网相关产品开发流程与技术",
+        "计算机网络与通信协议",
+        "TCP/UDP",
+        "IP/ARP",
+        "DNS",
+        "DHCP",
+        "WiFi（802.11）工作原理",
+        "消息队列/序列化机制",
+        "网络抓包与协议分析能力",
+        "Wireshark / tcpdump 等",
+        "读包定位问题",
+        "Linux 环境与常用命令",
+        "交叉编译",
+        "部署"
+      ],
+      "posted_at": "2026-12-23T02:39:52",
+      "first_seen_at": "2026-12-23T21:38:23.148005",
+      "last_seen_at": "2026-12-23T21:39:29.798835"
+    },
     {
       "id": 1221231,
       "title": "IT桌面运维（2027年应届生）",
@@ -57,7 +712,7 @@
       ],
       "posted_at": "2026-12-22T05:21:14",
       "first_seen_at": "2026-12-22T21:15:21.708630",
-      "last_seen_at": "2026-12-22T21:16:08.115465"
+      "last_seen_at": "2026-12-23T21:21:19.924363"
     },
     {
       "id": 1221484,
@@ -126,7 +781,7 @@
       ],
       "posted_at": "2026-12-22T02:47:38",
       "first_seen_at": "2026-12-22T22:34:45.541634",
-      "last_seen_at": "2026-12-22T22:35:26.372261"
+      "last_seen_at": "2026-12-23T22:36:28.330745"
     },
     {
       "id": 1219672,
@@ -182,7 +837,7 @@
       ],
       "posted_at": "2026-12-21T16:00:00",
       "first_seen_at": "2026-12-22T19:06:48.871189",
-      "last_seen_at": "2026-12-22T20:05:33.046740"
+      "last_seen_at": "2026-12-23T19:08:00.993137"
     },
     {
       "id": 1219643,
@@ -241,7 +896,7 @@
       ],
       "posted_at": "2026-12-21T16:00:00",
       "first_seen_at": "2026-12-22T19:05:27.716726",
-      "last_seen_at": "2026-12-22T19:06:18.397142"
+      "last_seen_at": "2026-12-23T19:06:46.863102"
     },
     {
       "id": 1218364,
@@ -296,7 +951,7 @@
       ],
       "posted_at": "2026-12-21T08:35:04",
       "first_seen_at": "2026-12-21T20:13:13.596662",
-      "last_seen_at": "2026-12-22T20:28:34.211663"
+      "last_seen_at": "2026-12-23T20:46:34.879797"
     },
     {
       "id": 1219067,
@@ -353,7 +1008,7 @@
       ],
       "posted_at": "2026-12-21T08:15:45",
       "first_seen_at": "2026-12-21T21:06:52.159702",
-      "last_seen_at": "2026-12-22T21:16:52.792659"
+      "last_seen_at": "2026-12-23T21:20:52.041735"
     },
     {
       "id": 1219068,
@@ -410,7 +1065,7 @@
       ],
       "posted_at": "2026-12-21T08:14:38",
       "first_seen_at": "2026-12-21T21:06:52.159702",
-      "last_seen_at": "2026-12-22T21:16:52.792659"
+      "last_seen_at": "2026-12-23T21:20:52.041735"
     },
     {
       "id": 1217745,
@@ -467,7 +1122,7 @@
       ],
       "posted_at": "2026-12-21T07:32:20",
       "first_seen_at": "2026-12-21T19:23:23.558929",
-      "last_seen_at": "2026-12-22T19:23:23.316408"
+      "last_seen_at": "2026-12-23T19:23:27.798422"
     },
     {
       "id": 1218250,
@@ -529,7 +1184,7 @@
       ],
       "posted_at": "2026-12-21T07:16:07",
       "first_seen_at": "2026-12-21T20:01:43.352377",
-      "last_seen_at": "2026-12-22T20:17:37.587907"
+      "last_seen_at": "2026-12-23T20:35:02.181752"
     },
     {
       "id": 1217724,
@@ -592,7 +1247,7 @@
       ],
       "posted_at": "2026-12-21T07:15:16",
       "first_seen_at": "2026-12-21T19:23:03.512154",
-      "last_seen_at": "2026-12-22T19:23:05.554832"
+      "last_seen_at": "2026-12-23T19:23:07.492788"
     },
     {
       "id": 1217666,
@@ -663,7 +1318,7 @@
       ],
       "posted_at": "2026-12-21T07:15:16",
       "first_seen_at": "2026-12-21T19:20:28.424455",
-      "last_seen_at": "2026-12-22T19:20:44.781968"
+      "last_seen_at": "2026-12-23T19:20:29.582344"
     },
     {
       "id": 1215941,
@@ -716,7 +1371,7 @@
       "skills": [],
       "posted_at": "2026-12-18T08:30:41",
       "first_seen_at": "2026-12-18T20:15:31.559681",
-      "last_seen_at": "2026-12-22T20:30:50.834148"
+      "last_seen_at": "2026-12-23T20:48:51.704654"
     },
     {
       "id": 1216301,
@@ -777,7 +1432,7 @@
       ],
       "posted_at": "2026-12-18T03:25:58",
       "first_seen_at": "2026-12-18T20:56:22.032278",
-      "last_seen_at": "2026-12-22T20:58:23.501003"
+      "last_seen_at": "2026-12-23T19:43:00.233719"
     },
     {
       "id": 1216300,
@@ -842,7 +1497,7 @@
       ],
       "posted_at": "2026-12-18T03:25:47",
       "first_seen_at": "2026-12-18T20:56:22.032278",
-      "last_seen_at": "2026-12-22T20:58:23.501003"
+      "last_seen_at": "2026-12-23T19:43:00.233719"
     },
     {
       "id": 1216603,
@@ -900,7 +1555,7 @@
       ],
       "posted_at": "2026-12-18T01:25:31",
       "first_seen_at": "2026-12-18T21:36:20.217458",
-      "last_seen_at": "2026-12-22T21:36:23.388913"
+      "last_seen_at": "2026-12-23T21:38:23.148005"
     },
     {
       "id": 1213659,
@@ -960,7 +1615,7 @@
       "skills": [],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T19:23:05.622562",
-      "last_seen_at": "2026-12-22T19:24:50.996425"
+      "last_seen_at": "2026-12-23T19:24:58.531426"
     },
     {
       "id": 1213615,
@@ -1020,7 +1675,7 @@
       "skills": [],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T19:20:44.698512",
-      "last_seen_at": "2026-12-22T19:21:46.044380"
+      "last_seen_at": "2026-12-23T19:21:41.571843"
     },
     {
       "id": 1211473,
@@ -1084,7 +1739,7 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-16T19:23:46.605437",
-      "last_seen_at": "2026-12-22T19:24:50.996425"
+      "last_seen_at": "2026-12-23T19:24:58.531426"
     },
     {
       "id": 1211430,
@@ -1141,7 +1796,7 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-16T19:21:29.408607",
-      "last_seen_at": "2026-12-22T19:21:46.044380"
+      "last_seen_at": "2026-12-23T19:21:41.571843"
     },
     {
       "id": 1209267,
@@ -1194,7 +1849,7 @@
       ],
       "posted_at": "2026-12-15T10:00:00",
       "first_seen_at": "2026-12-15T19:24:46.141030",
-      "last_seen_at": "2026-12-22T19:23:14.021434"
+      "last_seen_at": "2026-12-23T19:23:18.309067"
     },
     {
       "id": 1206866,
@@ -1260,7 +1915,7 @@
       ],
       "posted_at": "2026-12-14T00:32:20.081000",
       "first_seen_at": "2026-12-14T19:25:21.809768",
-      "last_seen_at": "2026-12-22T19:25:34.146250"
+      "last_seen_at": "2026-12-23T19:27:31.583828"
     },
     {
       "id": 1207929,
@@ -1305,7 +1960,7 @@
       "skills": [],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T21:16:20.923644",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1205321,
@@ -1360,7 +2015,7 @@
       "skills": [],
       "posted_at": "2026-12-11T16:00:00",
       "first_seen_at": "2026-12-11T21:04:08.425316",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1205259,
@@ -1421,7 +2076,7 @@
       "skills": [],
       "posted_at": "2026-12-11T02:00:00",
       "first_seen_at": "2026-12-11T21:04:08.425316",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1205258,
@@ -1482,7 +2137,7 @@
       "skills": [],
       "posted_at": "2026-12-11T02:00:00",
       "first_seen_at": "2026-12-11T21:04:08.425316",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1203927,
@@ -1548,7 +2203,7 @@
       ],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T19:05:08.189091",
-      "last_seen_at": "2026-12-22T19:05:27.716726"
+      "last_seen_at": "2026-12-23T19:06:46.863102"
     },
     {
       "id": 1205705,
@@ -1607,7 +2262,7 @@
       ],
       "posted_at": "2026-12-10T08:24:31",
       "first_seen_at": "2026-12-11T23:54:56.790610",
-      "last_seen_at": "2026-12-22T21:43:51.770107"
+      "last_seen_at": "2026-12-23T21:46:41.091081"
     },
     {
       "id": 1203593,
@@ -1662,7 +2317,7 @@
       ],
       "posted_at": "2026-12-10T06:17:01",
       "first_seen_at": "2026-12-11T13:09:59.604786",
-      "last_seen_at": "2026-12-22T20:09:29.736801"
+      "last_seen_at": "2026-12-23T20:26:39.444094"
     },
     {
       "id": 1200951,
@@ -1723,7 +2378,7 @@
       ],
       "posted_at": "2026-12-09T09:00:45",
       "first_seen_at": "2026-12-09T21:12:59.254980",
-      "last_seen_at": "2026-12-22T20:36:24.299469"
+      "last_seen_at": "2026-12-23T20:54:23.276340"
     },
     {
       "id": 1199292,
@@ -1785,7 +2440,7 @@
       ],
       "posted_at": "2026-12-09T03:23:48",
       "first_seen_at": "2026-12-09T19:29:43.275539",
-      "last_seen_at": "2026-12-22T19:22:44.625343"
+      "last_seen_at": "2026-12-23T19:22:56.592288"
     },
     {
       "id": 1199293,
@@ -1851,7 +2506,7 @@
       ],
       "posted_at": "2026-12-09T03:18:16",
       "first_seen_at": "2026-12-09T19:29:43.275539",
-      "last_seen_at": "2026-12-22T19:22:44.625343"
+      "last_seen_at": "2026-12-23T19:22:56.592288"
     },
     {
       "id": 1199294,
@@ -1919,7 +2574,7 @@
       ],
       "posted_at": "2026-12-09T02:18:44",
       "first_seen_at": "2026-12-09T19:29:43.275539",
-      "last_seen_at": "2026-12-22T19:22:44.625343"
+      "last_seen_at": "2026-12-23T19:22:56.592288"
     },
     {
       "id": 1200583,
@@ -1976,7 +2631,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T20:45:57.190595",
-      "last_seen_at": "2026-12-22T20:42:23.666638"
+      "last_seen_at": "2026-12-23T20:38:22.456205"
     },
     {
       "id": 1198805,
@@ -2043,7 +2698,7 @@
       ],
       "posted_at": "2026-12-08T13:09:45",
       "first_seen_at": "2026-12-09T19:05:10.186556",
-      "last_seen_at": "2026-12-22T19:09:38.802515"
+      "last_seen_at": "2026-12-23T19:09:52.103166"
     },
     {
       "id": 1197039,
@@ -2106,7 +2761,7 @@
       ],
       "posted_at": "2026-12-08T08:51:06",
       "first_seen_at": "2026-12-08T19:30:36.609546",
-      "last_seen_at": "2026-12-22T19:24:50.996425"
+      "last_seen_at": "2026-12-23T19:24:58.531426"
     },
     {
       "id": 1196974,
@@ -2169,7 +2824,7 @@
       ],
       "posted_at": "2026-12-08T08:51:06",
       "first_seen_at": "2026-12-08T19:29:11.868281",
-      "last_seen_at": "2026-12-22T19:21:46.044380"
+      "last_seen_at": "2026-12-23T19:21:41.571843"
     },
     {
       "id": 1196802,
@@ -2225,7 +2880,7 @@
       ],
       "posted_at": "2026-12-08T02:35:45",
       "first_seen_at": "2026-12-08T19:24:23.023541",
-      "last_seen_at": "2026-12-22T19:29:00.072181"
+      "last_seen_at": "2026-12-23T19:28:50.606308"
     },
     {
       "id": 1196801,
@@ -2283,7 +2938,7 @@
       ],
       "posted_at": "2026-12-08T02:35:45",
       "first_seen_at": "2026-12-08T19:24:23.023541",
-      "last_seen_at": "2026-12-22T19:29:00.072181"
+      "last_seen_at": "2026-12-23T19:28:50.606308"
     },
     {
       "id": 1198577,
@@ -2344,7 +2999,7 @@
       ],
       "posted_at": "2026-12-07T17:55:18",
       "first_seen_at": "2026-12-08T21:10:51.430924",
-      "last_seen_at": "2026-12-22T19:06:59.087338"
+      "last_seen_at": "2026-12-23T19:51:03.336695"
     },
     {
       "id": 1196425,
@@ -2400,7 +3055,7 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:05:06.870320",
-      "last_seen_at": "2026-12-22T19:05:27.716726"
+      "last_seen_at": "2026-12-23T19:06:46.863102"
     },
     {
       "id": 1195841,
@@ -2457,7 +3112,7 @@
       ],
       "posted_at": "2026-12-07T08:22:01",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1194910,
@@ -2510,7 +3165,7 @@
       ],
       "posted_at": "2026-12-07T07:42:11",
       "first_seen_at": "2026-12-07T19:38:06.430427",
-      "last_seen_at": "2026-12-22T20:53:11.789905"
+      "last_seen_at": "2026-12-23T20:45:46.771812"
     },
     {
       "id": 1196939,
@@ -2567,7 +3222,7 @@
       "skills": [],
       "posted_at": "2026-12-07T02:44:47",
       "first_seen_at": "2026-12-08T19:26:59.373945",
-      "last_seen_at": "2026-12-22T21:16:52.792659"
+      "last_seen_at": "2026-12-23T21:20:52.041735"
     },
     {
       "id": 1194812,
@@ -2629,7 +3284,7 @@
       ],
       "posted_at": "2026-12-07T01:00:05",
       "first_seen_at": "2026-12-07T19:31:50.940634",
-      "last_seen_at": "2026-12-22T19:22:49.455484"
+      "last_seen_at": "2026-12-23T19:23:01.945167"
     },
     {
       "id": 1194285,
@@ -2693,7 +3348,7 @@
       ],
       "posted_at": "2026-12-07T01:00:05",
       "first_seen_at": "2026-12-07T19:04:51.047147",
-      "last_seen_at": "2026-12-22T19:04:38.184581"
+      "last_seen_at": "2026-12-23T19:05:56.804097"
     },
     {
       "id": 1194859,
@@ -2751,7 +3406,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T19:34:39.995922",
-      "last_seen_at": "2026-12-22T19:36:51.836222"
+      "last_seen_at": "2026-12-23T19:35:04.960996"
     },
     {
       "id": 1194080,
@@ -2817,7 +3472,7 @@
       "skills": [],
       "posted_at": "2026-12-05T00:40:54",
       "first_seen_at": "2026-12-06T20:20:17.430586",
-      "last_seen_at": "2026-12-22T22:38:33.860134"
+      "last_seen_at": "2026-12-23T22:38:32.845939"
     },
     {
       "id": 1194796,
@@ -2866,7 +3521,7 @@
       "skills": [],
       "posted_at": "2026-12-04T16:00:00",
       "first_seen_at": "2026-12-07T19:30:47.300101",
-      "last_seen_at": "2026-12-22T19:24:50.996425"
+      "last_seen_at": "2026-12-23T19:24:58.531426"
     },
     {
       "id": 1194716,
@@ -2915,7 +3570,7 @@
       "skills": [],
       "posted_at": "2026-12-04T16:00:00",
       "first_seen_at": "2026-12-07T19:29:14.406699",
-      "last_seen_at": "2026-12-22T19:21:46.044380"
+      "last_seen_at": "2026-12-23T19:21:41.571843"
     },
     {
       "id": 1195858,
@@ -2974,7 +3629,7 @@
       ],
       "posted_at": "2026-12-04T11:11:36",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1192825,
@@ -3019,7 +3674,7 @@
       ],
       "posted_at": "2026-12-04T08:30:00",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1193365,
@@ -3116,7 +3771,7 @@
       ],
       "posted_at": "2026-12-04T02:58:04",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1192465,
@@ -3171,7 +3826,7 @@
       "skills": [],
       "posted_at": "2026-12-04T02:36:17",
       "first_seen_at": "2026-12-04T20:04:52.401411",
-      "last_seen_at": "2026-12-22T20:30:50.834148"
+      "last_seen_at": "2026-12-23T20:48:51.704654"
     },
     {
       "id": 1192686,
@@ -3225,7 +3880,7 @@
       "skills": [],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1190064,
@@ -3283,7 +3938,7 @@
       ],
       "posted_at": "2026-12-03T10:47:49",
       "first_seen_at": "2026-12-03T18:37:07.263072",
-      "last_seen_at": "2026-12-22T21:36:23.388913"
+      "last_seen_at": "2026-12-23T21:38:23.148005"
     },
     {
       "id": 1191410,
@@ -3342,7 +3997,7 @@
       ],
       "posted_at": "2026-12-03T09:16:56",
       "first_seen_at": "2026-12-03T19:46:34.868230",
-      "last_seen_at": "2026-12-22T22:18:32.301874"
+      "last_seen_at": "2026-12-23T22:18:44.923003"
     },
     {
       "id": 1184269,
@@ -3412,7 +4067,7 @@
       ],
       "posted_at": "2026-12-03T03:11:25",
       "first_seen_at": "2026-12-03T16:07:22.613991",
-      "last_seen_at": "2026-12-22T19:07:45.167117"
+      "last_seen_at": "2026-12-23T19:07:26.234437"
     },
     {
       "id": 1192802,
@@ -3467,7 +4122,7 @@
       ],
       "posted_at": "2026-12-02T08:53:18",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1189101,
@@ -3524,7 +4179,7 @@
       ],
       "posted_at": "2026-12-02T06:08:06",
       "first_seen_at": "2026-12-03T18:04:33.652295",
-      "last_seen_at": "2026-12-22T20:17:52.920829"
+      "last_seen_at": "2026-12-23T20:13:56.179603"
     },
     {
       "id": 1186550,
@@ -3580,7 +4235,7 @@
       ],
       "posted_at": "2026-12-01T23:00:09.716000",
       "first_seen_at": "2026-12-03T16:51:20.412335",
-      "last_seen_at": "2026-12-22T19:36:17.406980"
+      "last_seen_at": "2026-12-23T19:36:22.900400"
     },
     {
       "id": 1186787,
@@ -3647,7 +4302,7 @@
       ],
       "posted_at": "2026-12-01T06:38:52",
       "first_seen_at": "2026-12-03T17:07:51.913545",
-      "last_seen_at": "2026-12-22T20:30:50.834148"
+      "last_seen_at": "2026-12-23T20:48:51.704654"
     },
     {
       "id": 1191375,
@@ -3708,7 +4363,7 @@
       ],
       "posted_at": "2026-12-01T02:21:52",
       "first_seen_at": "2026-12-03T19:42:53.267646",
-      "last_seen_at": "2026-12-22T22:28:34.398788"
+      "last_seen_at": "2026-12-23T22:29:01.654440"
     },
     {
       "id": 1187755,
@@ -3769,7 +4424,7 @@
       ],
       "posted_at": "2026-12-01T01:45:38",
       "first_seen_at": "2026-12-03T17:48:30.835322",
-      "last_seen_at": "2026-12-22T21:16:52.792659"
+      "last_seen_at": "2026-12-23T21:20:52.041735"
     },
     {
       "id": 1186221,
@@ -3832,7 +4487,7 @@
       ],
       "posted_at": "2026-12-01T01:38:21.023000",
       "first_seen_at": "2026-12-03T16:37:58.761779",
-      "last_seen_at": "2026-12-22T19:25:13.730560"
+      "last_seen_at": "2026-12-23T19:27:11.991799"
     },
     {
       "id": 1186227,
@@ -3893,7 +4548,7 @@
       ],
       "posted_at": "2026-12-01T01:06:50.248000",
       "first_seen_at": "2026-12-03T16:37:58.761779",
-      "last_seen_at": "2026-12-22T19:25:13.730560"
+      "last_seen_at": "2026-12-23T19:27:11.991799"
     },
     {
       "id": 1186230,
@@ -3961,7 +4616,7 @@
       ],
       "posted_at": "2026-12-01T01:00:22.110000",
       "first_seen_at": "2026-12-03T16:37:58.761779",
-      "last_seen_at": "2026-12-22T19:25:13.730560"
+      "last_seen_at": "2026-12-23T19:27:11.991799"
     },
     {
       "id": 1186232,
@@ -4024,7 +4679,7 @@
       ],
       "posted_at": "2026-12-01T00:41:16.602000",
       "first_seen_at": "2026-12-03T16:37:58.761779",
-      "last_seen_at": "2026-12-22T19:25:13.730560"
+      "last_seen_at": "2026-12-23T19:27:11.991799"
     },
     {
       "id": 1184961,
@@ -4084,7 +4739,7 @@
       ],
       "posted_at": "2026-11-30T18:27:59.365000",
       "first_seen_at": "2026-12-03T16:11:38.968709",
-      "last_seen_at": "2026-12-22T19:12:42.090862"
+      "last_seen_at": "2026-12-23T19:16:46.497887"
     },
     {
       "id": 1182315,
@@ -4140,7 +4795,7 @@
       ],
       "posted_at": "2026-11-30T16:17:07",
       "first_seen_at": "2026-11-30T20:38:49.374566",
-      "last_seen_at": "2026-12-22T19:19:51.901227"
+      "last_seen_at": "2026-12-23T19:19:42.839832"
     },
     {
       "id": 1188721,
@@ -4197,7 +4852,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1183309,
@@ -4264,7 +4919,7 @@
       ],
       "posted_at": "2026-11-30T14:53:25",
       "first_seen_at": "2026-11-30T22:03:31.869582",
-      "last_seen_at": "2026-12-22T21:42:22.644368"
+      "last_seen_at": "2026-12-23T21:44:22.177900"
     },
     {
       "id": 1183017,
@@ -4323,7 +4978,7 @@
       ],
       "posted_at": "2026-11-30T13:12:03",
       "first_seen_at": "2026-11-30T21:29:03.122434",
-      "last_seen_at": "2026-12-22T19:11:11.932720"
+      "last_seen_at": "2026-12-23T19:11:10.569745"
     },
     {
       "id": 1183715,
@@ -4377,7 +5032,7 @@
       ],
       "posted_at": "2026-11-30T08:37:16",
       "first_seen_at": "2026-11-30T23:08:51.372145",
-      "last_seen_at": "2026-12-22T21:08:36.866391"
+      "last_seen_at": "2026-12-23T21:16:37.704903"
     },
     {
       "id": 1180298,
@@ -4432,7 +5087,7 @@
       ],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T19:00:18.136778",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1179259,
@@ -4493,7 +5148,7 @@
       ],
       "posted_at": "2026-11-27T16:33:43",
       "first_seen_at": "2026-11-27T22:54:04.962060",
-      "last_seen_at": "2026-12-22T21:48:38.207992"
+      "last_seen_at": "2026-12-23T21:50:46.309973"
     },
     {
       "id": 1183219,
@@ -4572,7 +5227,7 @@
       ],
       "posted_at": "2026-11-27T00:00:00",
       "first_seen_at": "2026-11-30T21:40:06.355847",
-      "last_seen_at": "2026-12-22T19:01:27.824223"
+      "last_seen_at": "2026-12-23T19:01:23.957892"
     },
     {
       "id": 1182825,
@@ -4651,7 +5306,7 @@
       ],
       "posted_at": "2026-11-27T00:00:00",
       "first_seen_at": "2026-11-30T21:14:51.661800",
-      "last_seen_at": "2026-12-22T19:22:44.625343"
+      "last_seen_at": "2026-12-23T19:22:56.592288"
     },
     {
       "id": 1174013,
@@ -4714,7 +5369,7 @@
       ],
       "posted_at": "2026-11-26T16:00:00",
       "first_seen_at": "2026-11-26T19:00:20.963373",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1172126,
@@ -4769,7 +5424,7 @@
       "skills": [],
       "posted_at": "2026-11-26T12:00:00",
       "first_seen_at": "2026-11-25T20:31:36.822808",
-      "last_seen_at": "2026-12-22T19:24:50.996425"
+      "last_seen_at": "2026-12-23T19:24:58.531426"
     },
     {
       "id": 1172109,
@@ -4824,7 +5479,7 @@
       "skills": [],
       "posted_at": "2026-11-26T12:00:00",
       "first_seen_at": "2026-11-25T20:30:45.202912",
-      "last_seen_at": "2026-12-22T19:21:46.044380"
+      "last_seen_at": "2026-12-23T19:21:41.571843"
     },
     {
       "id": 1175566,
@@ -4883,7 +5538,7 @@
       ],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T21:06:06.089202",
-      "last_seen_at": "2026-12-22T19:09:39.553546"
+      "last_seen_at": "2026-12-23T19:09:43.836168"
     },
     {
       "id": 1175556,
@@ -4942,7 +5597,7 @@
       ],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T21:03:58.642259",
-      "last_seen_at": "2026-12-22T19:09:05.376830"
+      "last_seen_at": "2026-12-23T19:09:13.369297"
     },
     {
       "id": 1175169,
@@ -5001,7 +5656,7 @@
       ],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T20:28:47.671991",
-      "last_seen_at": "2026-12-22T19:07:02.115617"
+      "last_seen_at": "2026-12-23T19:06:50.978233"
     },
     {
       "id": 1173560,
@@ -5060,7 +5715,7 @@
       ],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T19:00:20.963373",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1173539,
@@ -5110,7 +5765,7 @@
       "skills": [],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T19:00:20.963373",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1172487,
@@ -5171,7 +5826,7 @@
       ],
       "posted_at": "2026-11-25T00:00:00",
       "first_seen_at": "2026-11-25T20:59:11.170783",
-      "last_seen_at": "2026-12-22T19:11:32.526366"
+      "last_seen_at": "2026-12-23T19:11:32.365655"
     },
     {
       "id": 1172481,
@@ -5233,7 +5888,7 @@
       ],
       "posted_at": "2026-11-25T00:00:00",
       "first_seen_at": "2026-11-25T20:58:16.121378",
-      "last_seen_at": "2026-12-22T19:09:48.947943"
+      "last_seen_at": "2026-12-23T19:09:51.821761"
     },
     {
       "id": 1172478,
@@ -5295,7 +5950,7 @@
       ],
       "posted_at": "2026-11-25T00:00:00",
       "first_seen_at": "2026-11-25T20:57:10.007130",
-      "last_seen_at": "2026-12-22T19:09:39.553546"
+      "last_seen_at": "2026-12-23T19:09:43.836168"
     },
     {
       "id": 1172265,
@@ -5353,7 +6008,7 @@
       ],
       "posted_at": "2026-11-25T00:00:00",
       "first_seen_at": "2026-11-25T20:35:23.919842",
-      "last_seen_at": "2026-12-22T19:05:27.716726"
+      "last_seen_at": "2026-12-23T19:06:46.863102"
     },
     {
       "id": 1171737,
@@ -5415,844 +6070,6 @@
       "posted_at": "2026-11-25T00:00:00",
       "first_seen_at": "2026-11-25T19:50:18.628620",
       "last_seen_at": "2026-12-11T12:01:23.798223"
-    },
-    {
-      "id": 1167473,
-      "title": "网络运维工程师",
-      "company": "平安集团",
-      "brand": "中国平安",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2QE0wb3iS9dY3xwaeEN9XxT.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://campus.pingan.com/positionDetail?positionId=54f66667d9c535e3bdf3110361bf332a",
-      "status": "open",
-      "cities": [
-        "深圳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "深圳"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "运维/技术支持",
-      "category_l3": "网络工程师",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "金融"
-      ],
-      "majors": [
-        "通信工程",
-        "计算机类",
-        "软件工程"
-      ],
-      "graduation_requirement": "2027年毕业的国内外院校硕士及以上学历，计算机、通信、软件等信息技术相关专业",
-      "major_requirement": "计算机、通信、软件等信息技术相关专业",
-      "major_status": "required",
-      "overseas_students": true,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "TCP/IP网络技术",
-        "路由交换技术",
-        "EIGRP",
-        "BGP",
-        "OSPF"
-      ],
-      "posted_at": "2026-11-24T16:57:52",
-      "first_seen_at": "2026-11-24T19:07:09.093579",
-      "last_seen_at": "2026-12-22T20:39:08.394436"
-    },
-    {
-      "id": 1167474,
-      "title": "主机运维工程师",
-      "company": "平安集团",
-      "brand": "中国平安",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2QE0wb3iS9dY3xwaeEN9XxT.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://campus.pingan.com/positionDetail?positionId=1ab83a73529c3d8f9eef5388c299d3d2",
-      "status": "open",
-      "cities": [
-        "深圳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "深圳"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "运维/技术支持",
-      "category_l3": "运维工程师",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "金融"
-      ],
-      "majors": [
-        "计算机类",
-        "计算机科学与技术",
-        "软件工程",
-        "网络工程",
-        "信息安全"
-      ],
-      "graduation_requirement": "2027年毕业的国内外院校硕士及以上学历，计算机、软件工程、网络工程、信息安全等相关专业优先；",
-      "major_requirement": "计算机、软件工程、网络工程、信息安全等相关专业优先",
-      "major_status": "unknown",
-      "overseas_students": true,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Linux操作系统常用命令及基本运维操作",
-        "AI工具使用基础",
-        "AI辅助工具（如大模型对话工具、AI编程助手等）",
-        "TCP/IP协议及常见网络故障排查方法",
-        "Shell/Python等至少一种脚本语言"
-      ],
-      "posted_at": "2026-11-24T16:55:17",
-      "first_seen_at": "2026-11-24T19:07:09.093579",
-      "last_seen_at": "2026-12-22T20:39:08.394436"
-    },
-    {
-      "id": 1167475,
-      "title": "应用运维工程师",
-      "company": "平安集团",
-      "brand": "中国平安",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2QE0wb3iS9dY3xwaeEN9XxT.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://campus.pingan.com/positionDetail?positionId=d962606b708c3775abc1142279a87da4",
-      "status": "open",
-      "cities": [
-        "深圳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "深圳"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "运维/技术支持",
-      "category_l3": "运维工程师",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "金融"
-      ],
-      "majors": [
-        "电子信息类",
-        "通信工程",
-        "自动化",
-        "计算机类",
-        "计算机科学与技术",
-        "软件工程"
-      ],
-      "graduation_requirement": "2027年毕业的国内外硕士及以上学历，计算机、软件工程、通信、电子信息、自动化、等信息技术相关专业优先；",
-      "major_requirement": "计算机、软件工程、通信、电子信息、自动化、等信息技术相关专业优先；",
-      "major_status": "unknown",
-      "overseas_students": true,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "计算机网络",
-        "操作系统",
-        "数据库"
-      ],
-      "posted_at": "2026-11-24T16:52:25",
-      "first_seen_at": "2026-11-24T19:07:09.093579",
-      "last_seen_at": "2026-12-22T20:39:08.394436"
-    },
-    {
-      "id": 1169456,
-      "title": "校招-系统运营工程师(J18524)",
-      "company": "零跑汽车",
-      "brand": "零跑汽车",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Detq7ryVOL1JPEKa2hW6n3.ico",
-      "company_tags": [
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://leapmotor.zhiye.com/campus/detail?jobAdId=aa2af9dd-be00-4356-b4ed-80d4dfbda4cb",
-      "status": "open",
-      "cities": [
-        "杭州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "杭州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "运维/技术支持",
-      "category_l3": "IT技术支持",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "计算机类",
-        "信息管理与信息系统",
-        "工商管理"
-      ],
-      "graduation_requirement": "校招-系统运营工程师(J18524)",
-      "major_requirement": "全日制本科及以上学历，计算机、信息管理、工商管理等相关专业优先；",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "沟通表达能力",
-        "文档撰写能力",
-        "AI 工具",
-        "知识库、agent的基本玩法",
-        "Excel（或 SQL 等工具）",
-        "基础的数据统计与分析"
-      ],
-      "posted_at": "2026-11-24T13:37:56",
-      "first_seen_at": "2026-11-24T22:06:26.006664",
-      "last_seen_at": "2026-12-22T21:36:23.388913"
-    },
-    {
-      "id": 1168950,
-      "title": "2027届-硕士-容器平台运维工程师（成都）",
-      "company": "康龙化成（成都）临床研究服务有限公司",
-      "brand": "康龙化成临床研究服务",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3TSwl9ByUUa3VHFjr31EYi6.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/pharmaron/44352#/job/9b71b002-effb-481a-b40c-fa92bafe1530",
-      "status": "open",
-      "cities": [
-        "成都"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "四川",
-          "city": "成都"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "运维/技术支持",
-      "category_l3": "运维工程师",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [
-        "电子信息类",
-        "计算机类",
-        "软件工程",
-        "网络工程"
-      ],
-      "graduation_requirement": "2027届-硕士-容器平台运维工程师（成都）\n全日制应届硕士研究生，计算机、软件工程、网络工程、云计算、电子信息等相关专业。",
-      "major_requirement": "计算机、软件工程、网络工程、云计算、电子信息等相关专业。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Linux命令、进程、磁盘、网络、权限排查",
-        "TCP/IP、DNS、负载均衡、防火墙等网络原理",
-        "Kubernetes 核心原理",
-        "Pod、Deployment、Service、ConfigMap、Secret、Ingress、PV/PVC 等核心资源",
-        "Docker/Container 实操经验",
-        "Broadcom的VCF平台",
-        "vCenter进行VKS环境的配置和运维",
-        "CI/CD完整流程",
-        "Jenkins、GitLab CI、ArgoCD",
-        "流水线、镜像构建、自动部署、GitOps 思想",
-        "Shell/Python",
-        "Git、YAML",
-        "Ansible 批量部署、配置管理、简单巡检任务",
-        "Prometheus、Zabbix 监控平台",
-        "指标采集、告警规则配置、监控大盘搭建的基本思路",
-        "文档撰写"
-      ],
-      "posted_at": "2026-11-24T11:22:40",
-      "first_seen_at": "2026-11-24T21:10:06.229140",
-      "last_seen_at": "2026-12-22T20:17:52.920829"
-    },
-    {
-      "id": 1169430,
-      "title": "霞浦核电-技术支持岗(J31598)",
-      "company": "中核霞浦核电有限公司",
-      "brand": "中核霞浦核电",
-      "company_logo_url": null,
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://cnnc.zhiye.com/campus/detail?jobAdId=6360ed08-69c6-49da-bbcc-ec0407bec6dd",
-      "status": "open",
-      "cities": [
-        "宁德"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "福建",
-          "city": "宁德"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "运维/技术支持",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "能源",
-        "化工/材料"
-      ],
-      "majors": [
-        "机械类",
-        "测控技术与仪器",
-        "焊接技术与工程",
-        "电气类",
-        "核工程类",
-        "辐射防护与核安全"
-      ],
-      "graduation_requirement": "2027届大学本科及以上学历毕业生，本科生通过英语四级/研究生通过英语六级；",
-      "major_requirement": "核专业、辐射防护、放射化学、焊接类、暖通类、热能动力类、机械类、电气类、测控类等工科类相关专业；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "英语四级",
-        "英语六级"
-      ],
-      "posted_at": "2026-11-24T11:22:33",
-      "first_seen_at": "2026-11-24T22:05:02.523156",
-      "last_seen_at": "2026-12-22T20:50:49.857124"
-    },
-    {
-      "id": 1166658,
-      "title": "技术岗1(2027年)",
-      "company": "中国工业互联网研究院",
-      "brand": "中国工业互联网研究院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2VMqaG47EOpE49IcbJ4BfxXI.png",
-      "company_tags": [],
-      "url": "https://wecruit.hotjob.cn/SU61b014752f9d24431f48422c/pb/posDetail.html?postId=6b04ebc3500f5e5fede47e50&postType=campus",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "运维/技术支持",
-      "category_l3": "网络安全",
-      "education_min": "phd",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "公共事业",
-        "政府/事业单位"
-      ],
-      "majors": [
-        "理学",
-        "工学"
-      ],
-      "graduation_requirement": "技术岗1(2027年)",
-      "major_requirement": "工学、理学",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "计算机、信息通信、数据安全、网络安全等相关专业技术知识",
-        "通用办公软件",
-        "公文写作能力",
-        "常见网络数据安全漏洞",
-        "网络数据安全知识",
-        "常用编程语言",
-        "主流大模型、AI 智能体工具",
-        "AI 输出内容校验、甄别、二次加工能力"
-      ],
-      "posted_at": "2026-11-24T09:43:29",
-      "first_seen_at": "2026-11-24T02:01:32.782035",
-      "last_seen_at": "2026-12-11T16:53:21.183919"
-    },
-    {
-      "id": 1167399,
-      "title": "交付运维工程师（杭州）",
-      "company": "天翼视联科技股份有限公司",
-      "brand": "天翼视联科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3ZT8nS2HmilC1LGlJ61lRyG2.ico",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://wejob.chinatelecom.com.cn/wt/TELE/mobweb/v8/position/detail?postId=142004",
-      "status": "open",
-      "cities": [
-        "杭州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "杭州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "运维/技术支持",
-      "category_l3": "运维工程师",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Linux常用命令和基础服务配置",
-        "TCP/IP、HTTP等网络基础知识",
-        "常见数据库/中间件的基本使用",
-        "Shell或Python至少一种脚本语言",
-        "基础自动化意识",
-        "文档编写能力"
-      ],
-      "posted_at": "2026-11-24T09:35:18",
-      "first_seen_at": "2026-11-24T19:04:07.808532",
-      "last_seen_at": "2026-12-22T20:44:46.028275"
-    },
-    {
-      "id": 1167276,
-      "title": "交付运维工程师（杭州）",
-      "company": "天翼视联科技股份有限公司",
-      "brand": "天翼视联科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Sv6mzvkPfJ1WtUUA3vDBjX.ico",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://job.chinatelecom.com.cn/wt/TELE/web/index?brandCode=1&recruitType=1#postId=142004",
-      "status": "open",
-      "cities": [
-        "杭州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "杭州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "运维/技术支持",
-      "category_l3": "运维工程师",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "通信",
-        "半导体/电子"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Linux常用命令和基础服务配置",
-        "TCP/IP、HTTP等网络基础知识",
-        "常见数据库/中间件的基本使用",
-        "Shell或Python至少一种脚本语言",
-        "文档编写能力"
-      ],
-      "posted_at": "2026-11-24T09:35:18",
-      "first_seen_at": "2026-11-24T19:02:40.651334",
-      "last_seen_at": "2026-12-22T19:29:00.072181"
-    },
-    {
-      "id": 1168205,
-      "title": "技术人员",
-      "company": "新华社",
-      "brand": "新华社",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://job.xinhua-news.cn/gw?jobID=c10d0dc3-db04-4758-9391-2bbc175a25b4",
-      "status": "open",
-      "cities": [],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "宁夏",
-          "city": ""
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "运维/技术支持",
-      "category_l3": null,
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [
-        "电子信息类",
-        "电子科学与技术",
-        "计算机科学与技术",
-        "软件工程",
-        "智能科学与技术",
-        "网络空间安全"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "电子科学与技术（0809）\n信息与通信工程（0810）\n计算机科学与技术（0812）\n软件工程（0835）\n网络空间安全（0839）\n电子信息（0854）\n智能科学与技术（1405）",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "技术运维",
-        "网络安全",
-        "通信保障",
-        "大学英语六级425分以上",
-        "雅思6分以上",
-        "托福85分以上"
-      ],
-      "posted_at": "2026-11-24T00:00:00",
-      "first_seen_at": "2026-11-24T19:51:56.063462",
-      "last_seen_at": "2026-12-11T15:21:33.323119"
-    },
-    {
-      "id": 1168198,
-      "title": "技术人员",
-      "company": "新华社",
-      "brand": "新华社",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://job.xinhua-news.cn/gw?jobID=472e724d-f1db-407c-bb18-12528052dd32",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "运维/技术支持",
-      "category_l3": null,
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [
-        "电子信息类",
-        "电子科学与技术",
-        "计算机科学与技术",
-        "软件工程",
-        "智能科学与技术",
-        "网络空间安全"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "电子科学与技术（0809）\n信息与通信工程（0810）\n计算机科学与技术（0812）\n软件工程（0835）\n网络空间安全（0839）\n电子信息（0854）\n智能科学与技术（1405）",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "大学英语六级425分以上",
-        "雅思6分以上",
-        "托福85分以上"
-      ],
-      "posted_at": "2026-11-24T00:00:00",
-      "first_seen_at": "2026-11-24T19:51:56.063462",
-      "last_seen_at": "2026-12-11T15:21:24.406864"
-    },
-    {
-      "id": 1168193,
-      "title": "技术人员",
-      "company": "新华社",
-      "brand": "新华社",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://job.xinhua-news.cn/gw?jobID=1b1d9cd6-d90d-488d-b193-7e6de1bd5765",
-      "status": "open",
-      "cities": [],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "黑龙江",
-          "city": ""
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "运维/技术支持",
-      "category_l3": "运维工程师",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [
-        "电子信息类",
-        "电子科学与技术",
-        "计算机科学与技术",
-        "软件工程",
-        "智能科学与技术",
-        "网络空间安全"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "电子科学与技术（0809）\n信息与通信工程（0810）\n计算机科学与技术（0812）\n软件工程（0835）\n网络空间安全（0839）\n电子信息（0854）\n智能科学与技术（1405）",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "大学英语六级425分以上",
-        "雅思6分以上",
-        "托福85分以上"
-      ],
-      "posted_at": "2026-11-24T00:00:00",
-      "first_seen_at": "2026-11-24T19:51:56.063462",
-      "last_seen_at": "2026-12-11T15:23:35.992062"
-    },
-    {
-      "id": 1167575,
-      "title": "IT技术工程师(浙江）",
-      "company": "超聚变",
-      "brand": "超聚变",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2ALuK74spr6S14KU8A3AJHm9.png",
-      "company_tags": [
-        "unicorn",
-        "foreign",
-        "ai_startup"
-      ],
-      "url": "https://career.xfusion.com/OfficialPortal#/postDetail?mainPostId=0&postType=2&postId=6867",
-      "status": "open",
-      "cities": [],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": ""
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "运维/技术支持",
-      "category_l3": "IT技术支持",
-      "education_min": null,
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "通信",
-        "半导体/电子"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-11-24T00:00:00",
-      "first_seen_at": "2026-11-24T19:14:49.002709",
-      "last_seen_at": "2026-12-22T20:34:52.418775"
-    },
-    {
-      "id": 1167574,
-      "title": "IT技术工程师(广州）",
-      "company": "超聚变",
-      "brand": "超聚变",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2ALuK74spr6S14KU8A3AJHm9.png",
-      "company_tags": [
-        "unicorn",
-        "foreign",
-        "ai_startup"
-      ],
-      "url": "https://career.xfusion.com/OfficialPortal#/postDetail?mainPostId=0&postType=2&postId=6868",
-      "status": "open",
-      "cities": [
-        "广州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "运维/技术支持",
-      "category_l3": "IT技术支持",
-      "education_min": null,
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "通信",
-        "半导体/电子"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "服务器",
-        "HCI",
-        "AI（包含智算集成项目）"
-      ],
-      "posted_at": "2026-11-24T00:00:00",
-      "first_seen_at": "2026-11-24T19:14:49.002709",
-      "last_seen_at": "2026-12-22T20:34:52.418775"
     }
   ]
 }
