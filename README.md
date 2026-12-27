@@ -1,8 +1,8 @@
 # 2027 运维技术支持校招岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的运维技术支持方向的校招岗位，兼顾 2026 届春招补录与 2027 届校招，共 **99** 个，每天自动更新。
+最近 30 天企业官网新发布的运维技术支持方向的校招岗位，兼顾 2026 届春招补录与 2027 届校招，共 **96** 个，每天自动更新。
 
-最近更新：**2026-12-26**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-27**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>99</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/campus/devops.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_devops_campus">锦鲤求职 · 运维技术支持校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>96</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/campus/devops.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_devops_campus">锦鲤求职 · 运维技术支持校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/directions/campus/devops.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_devops_campus">
@@ -30,9 +30,9 @@
 
 ## 目录
 
-- [运维工程师](#运维工程师)（28）
+- [运维工程师](#运维工程师)（27）
 - [IT技术支持](#it技术支持)（17）
-- [网络安全](#网络安全)（16）
+- [网络安全](#网络安全)（14）
 - [运维开发工程师](#运维开发工程师)（7）
 - [网络工程师](#网络工程师)（6）
 - [技术文档工程师](#技术文档工程师)（3）
@@ -71,7 +71,6 @@
 | ↳ | **[项目运维岗](https://jinliqiuzhi.com/jobs/1186232.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-12-01 | — |
 | **哈尔滨电机厂** | **[运维服务岗位（公司本部）](https://jinliqiuzhi.com/jobs/1183017.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 哈尔滨 | 2026-11-30 | — |
 | **新点软件** | **[湖北交付工程师(J11692)](https://jinliqiuzhi.com/jobs/1183715.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 武汉 | 2026-11-30 | — |
-| **绿源集团控股** | **[运维工程师(J11417)](https://jinliqiuzhi.com/jobs/1179259.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 金华 | 2026-11-28 | — |
 
 ## IT技术支持
 
@@ -113,8 +112,6 @@
 | **字节跳动** | **[安全攻防工程师 - 安全与风控](https://jinliqiuzhi.com/jobs/1184961.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8)** | 深圳 | 2026-12-01 | — |
 | **河南省视博电子** | **[数据安全工程师](https://jinliqiuzhi.com/jobs/1188721.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8)** | 郑州 | 2026-12-01 | — |
 | **交通运输信息安全中心** | **[网络信息安全工程师](https://jinliqiuzhi.com/jobs/1180298.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8)** | 北京 | 2026-11-30 | — |
-| **中国卫通集团** | **[数智技术研发岗（网络安全）](https://jinliqiuzhi.com/jobs/1183219.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8)** | 北京 | 2026-11-27 | — |
-| ↳ | **[数智技术研发岗（网络安全）](https://jinliqiuzhi.com/jobs/1182825.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8)** | 北京 | 2026-11-27 | — |
 
 ## 运维开发工程师
 
